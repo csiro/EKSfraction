@@ -1,0 +1,571 @@
+"Ecosystem Type","Beginning State","Ending State","Driver(s)","Year","10%","50%","90%"
+"Euc Forest","Cleared forest with highly modified understorey","Cleared forest with modified understorey","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.24","0.656","0.96"
+"Euc Forest","Cleared forest with highly modified understorey","Cleared forest with modified understorey","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.332","0.767","0.996"
+"Euc Forest","Cleared forest with highly modified understorey","Cleared forest with modified understorey","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.225","0.888","1"
+"Euc Forest","Cleared forest with highly modified understorey","Regenerating overstorey with highly modified understorey ","Tree regeneration:  
+via replanting or natural recruitment","10","0.268","0.701","0.964"
+"Euc Forest","Cleared forest with highly modified understorey","Regenerating overstorey with highly modified understorey ","Tree regeneration:  
+via replanting or natural recruitment","25","0.26","0.794","0.999"
+"Euc Forest","Cleared forest with highly modified understorey","Regenerating overstorey with highly modified understorey ","Tree regeneration:  
+via replanting or natural recruitment","50","0.188","0.819","1"
+"Euc Forest","Cleared forest with modified understorey","Cleared forest with reference understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.037","0.311","0.921"
+"Euc Forest","Cleared forest with modified understorey","Cleared forest with reference understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.059","0.413","0.888"
+"Euc Forest","Cleared forest with modified understorey","Cleared forest with reference understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.103","0.346","0.988"
+"Euc Forest","Cleared forest with modified understorey","Regenerating overstorey with modified understorey ","Tree regeneration:  
+via replanting or natural recruitment  
+Moderate intensity livestock grazing","10","0.267","0.712","0.969"
+"Euc Forest","Cleared forest with modified understorey","Regenerating overstorey with modified understorey ","Tree regeneration:  
+via replanting or natural recruitment  
+Moderate intensity livestock grazing","25","0.284","0.821","0.999"
+"Euc Forest","Cleared forest with modified understorey","Regenerating overstorey with modified understorey ","Tree regeneration:  
+via replanting or natural recruitment  
+Moderate intensity livestock grazing","50","0.21","0.859","1"
+"Euc Forest","Cleared forest with reference understorey ","Regenerating overstorey with reference understorey ","Tree regeneration:  
+via replanting or natural recruitment  
+Marsupial grazing   
+Appropriate fire regime maintained","10","0.632","0.808","0.956"
+"Euc Forest","Cleared forest with reference understorey ","Regenerating overstorey with reference understorey ","Tree regeneration:  
+via replanting or natural recruitment  
+Marsupial grazing   
+Appropriate fire regime maintained","25","0.679","0.899","0.998"
+"Euc Forest","Cleared forest with reference understorey ","Regenerating overstorey with reference understorey ","Tree regeneration:  
+via replanting or natural recruitment  
+Marsupial grazing   
+Appropriate fire regime maintained","50","0.644","0.941","1"
+"Euc Forest","Cropping and exotic pastures","Cleared forest with highly modified understorey","Cease cultivation","10","0.077","0.463","0.919"
+"Euc Forest","Cropping and exotic pastures","Cleared forest with highly modified understorey","Cease cultivation","25","0.242","0.686","0.983"
+"Euc Forest","Cropping and exotic pastures","Cleared forest with highly modified understorey","Cease cultivation","50","0.362","0.874","1"
+"Euc Forest","Cropping and exotic pastures","Cleared forest with modified understorey","Cease cultivation  
+Reduce grazing pressure  
+Control weeds","10","0.06","0.374","0.883"
+"Euc Forest","Cropping and exotic pastures","Cleared forest with modified understorey","Cease cultivation  
+Reduce grazing pressure  
+Control weeds","25","0.129","0.448","0.935"
+"Euc Forest","Cropping and exotic pastures","Cleared forest with modified understorey","Cease cultivation  
+Reduce grazing pressure  
+Control weeds","50","0.148","0.608","0.993"
+"Euc Forest","Cropping and exotic pastures","Cleared forest with reference understorey","Gold star understorey renovation:  
+Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)  
+Manage total grazing pressure  
+Manage pest fauna  
+Intensive weed control (spot spraying, weed burner) and monitoring  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.038","0.211","0.77"
+"Euc Forest","Cropping and exotic pastures","Cleared forest with reference understorey","Gold star understorey renovation:  
+Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)  
+Manage total grazing pressure  
+Manage pest fauna  
+Intensive weed control (spot spraying, weed burner) and monitoring  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.198","0.499","0.923"
+"Euc Forest","Cropping and exotic pastures","Cleared forest with reference understorey","Gold star understorey renovation:  
+Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)  
+Manage total grazing pressure  
+Manage pest fauna  
+Intensive weed control (spot spraying, weed burner) and monitoring  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.162","0.828","1"
+"Euc Forest","Reference overstorey with highly modified understorey ","Reference overstorey with modified understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.235","0.553","0.896"
+"Euc Forest","Reference overstorey with highly modified understorey ","Reference overstorey with modified understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.449","0.847","0.992"
+"Euc Forest","Reference overstorey with highly modified understorey ","Reference overstorey with modified understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.539","0.984","1"
+"Euc Forest","Reference overstorey with modified understorey ","Reference forest","Gold star understorey renovation:  
+Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)  
+Add habitat structures (logs, nestboxes, rocks)  
+Supplementary overstorey planting (if needed)  
+Manage total grazing pressure  
+Manage pest fauna  
+Intensive weed control (spot spraying, weed burner) and monitoring  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.237","0.542","0.895"
+"Euc Forest","Reference overstorey with modified understorey ","Reference forest","Gold star understorey renovation:  
+Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)  
+Add habitat structures (logs, nestboxes, rocks)  
+Supplementary overstorey planting (if needed)  
+Manage total grazing pressure  
+Manage pest fauna  
+Intensive weed control (spot spraying, weed burner) and monitoring  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.408","0.798","0.991"
+"Euc Forest","Reference overstorey with modified understorey ","Reference forest","Gold star understorey renovation:  
+Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)  
+Add habitat structures (logs, nestboxes, rocks)  
+Supplementary overstorey planting (if needed)  
+Manage total grazing pressure  
+Manage pest fauna  
+Intensive weed control (spot spraying, weed burner) and monitoring  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.466","0.963","1"
+"Euc Forest","Regenerating overstorey with highly modified understorey ","Reference overstorey with highly modified understorey ","Structural renovation:  
+Time   
+Ecological thinning   
+Unregulated livestock grazing","10","0.001","0.109","0.982"
+"Euc Forest","Regenerating overstorey with highly modified understorey ","Reference overstorey with highly modified understorey ","Structural renovation:  
+Time   
+Ecological thinning   
+Unregulated livestock grazing","25","0.002","0.164","0.964"
+"Euc Forest","Regenerating overstorey with highly modified understorey ","Reference overstorey with highly modified understorey ","Structural renovation:  
+Time   
+Ecological thinning   
+Unregulated livestock grazing","50","0.013","0.305","0.922"
+"Euc Forest","Regenerating overstorey with highly modified understorey ","Regenerating overstorey with modified understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.177","0.465","0.868"
+"Euc Forest","Regenerating overstorey with highly modified understorey ","Regenerating overstorey with modified understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.261","0.768","0.987"
+"Euc Forest","Regenerating overstorey with highly modified understorey ","Regenerating overstorey with modified understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.177","0.894","1"
+"Euc Forest","Regenerating overstorey with modified understorey ","Reference overstorey with modified understorey ","Structural renovation:  
+Time   
+Ecological thinning   
+Moderate intensity livestock grazing","10","0.001","0.11","0.978"
+"Euc Forest","Regenerating overstorey with modified understorey ","Reference overstorey with modified understorey ","Structural renovation:  
+Time   
+Ecological thinning   
+Moderate intensity livestock grazing","25","0.002","0.164","0.957"
+"Euc Forest","Regenerating overstorey with modified understorey ","Reference overstorey with modified understorey ","Structural renovation:  
+Time   
+Ecological thinning   
+Moderate intensity livestock grazing","50","0.013","0.303","0.912"
+"Euc Forest","Regenerating overstorey with modified understorey ","Regenerating overstorey with reference understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.153","0.474","0.868"
+"Euc Forest","Regenerating overstorey with modified understorey ","Regenerating overstorey with reference understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.224","0.671","0.983"
+"Euc Forest","Regenerating overstorey with modified understorey ","Regenerating overstorey with reference understorey ","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition,   
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.172","0.85","1"
+"Euc Forest","Regenerating overstorey with reference understorey ","Reference forest","Structural renovation:  
+Time   
+Ecological thinning   
+Supplementary planting of missing native species  
+Add habitat structures (logs, nestboxes, rocks)","10","0.001","0.131","0.992"
+"Euc Forest","Regenerating overstorey with reference understorey ","Reference forest","Structural renovation:  
+Time   
+Ecological thinning   
+Supplementary planting of missing native species  
+Add habitat structures (logs, nestboxes, rocks)","25","0.002","0.187","0.978"
+"Euc Forest","Regenerating overstorey with reference understorey ","Reference forest","Structural renovation:  
+Time   
+Ecological thinning   
+Supplementary planting of missing native species  
+Add habitat structures (logs, nestboxes, rocks)","50","0.014","0.32","0.933"
+"Euc Forest","Removed","Cleared forest with highly modified understorey","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition  
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.28","0.607","0.93"
+"Euc Forest","Removed","Cleared forest with highly modified understorey","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition  
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.273","0.728","0.985"
+"Euc Forest","Removed","Cleared forest with highly modified understorey","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition  
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.117","0.875","1"
+"Euc Forest","Removed","Cleared forest with modified understorey","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition  
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.188","0.563","0.986"
+"Euc Forest","Removed","Cleared forest with modified understorey","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition  
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.235","0.619","0.965"
+"Euc Forest","Removed","Cleared forest with modified understorey","Basic understorey renovation:  
+Intensive weed control (incl weed burner), Supplementary native propagule addition  
+Reduced livestock grazing pressure  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.051","0.771","1"
+"Euc Forest","Removed","Cleared forest with reference understorey","Gold star understorey renovation:  
+Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)  
+Manage total grazing pressure  
+Manage pest fauna  
+Intensive weed control (spot spraying, weed burner) and monitoring  
+Reinstate appropriate fire regime  
+Soil renovation","10","0.053","0.393","0.937"
+"Euc Forest","Removed","Cleared forest with reference understorey","Gold star understorey renovation:  
+Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)  
+Manage total grazing pressure  
+Manage pest fauna  
+Intensive weed control (spot spraying, weed burner) and monitoring  
+Reinstate appropriate fire regime  
+Soil renovation","25","0.113","0.492","0.963"
+"Euc Forest","Removed","Cleared forest with reference understorey","Gold star understorey renovation:  
+Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)  
+Manage total grazing pressure  
+Manage pest fauna  
+Intensive weed control (spot spraying, weed burner) and monitoring  
+Reinstate appropriate fire regime  
+Soil renovation","50","0.162","0.586","0.999"
+"Euc Woodland","Cropping and exotic pastures","Depleted derived grassland","Cessation of cropping/cultivation; Livestock grazing (unregulated, set-stock, continuous)","10","0.169","0.501","0.89"
+"Euc Woodland","Cropping and exotic pastures","Depleted derived grassland","Cessation of cropping/cultivation; Livestock grazing (unregulated, set-stock, continuous)","25","0.244","0.704","0.953"
+"Euc Woodland","Cropping and exotic pastures","Depleted derived grassland","Cessation of cropping/cultivation; Livestock grazing (unregulated, set-stock, continuous)","50","0.156","0.886","1"
+"Euc Woodland","Cropping and exotic pastures","Diverse woodland regeneration","Revegetation - overstorey species; Revegetation - midstorey species; Cessation of cropping/cultivation; Cessation of fertiliser addition; Weed control - various methods (manual, chemical, other); Protection from browsing fauna (native or introduced)","10","0.056","0.324","0.908"
+"Euc Woodland","Cropping and exotic pastures","Diverse woodland regeneration","Revegetation - overstorey species; Revegetation - midstorey species; Cessation of cropping/cultivation; Cessation of fertiliser addition; Weed control - various methods (manual, chemical, other); Protection from browsing fauna (native or introduced)","25","0.089","0.518","0.962"
+"Euc Woodland","Cropping and exotic pastures","Diverse woodland regeneration","Revegetation - overstorey species; Revegetation - midstorey species; Cessation of cropping/cultivation; Cessation of fertiliser addition; Weed control - various methods (manual, chemical, other); Protection from browsing fauna (native or introduced)","50","0.063","0.651","1"
+"Euc Woodland","Depleted derived grassland","Diverse derived grassland","Weed control - fire; Exclude livestock; Cessation of fertiliser addition; Supplementary planting - groundstorey species","10","0.05","0.394","0.987"
+"Euc Woodland","Depleted derived grassland","Diverse derived grassland","Weed control - fire; Exclude livestock; Cessation of fertiliser addition; Supplementary planting - groundstorey species","25","0.156","0.537","0.937"
+"Euc Woodland","Depleted derived grassland","Diverse derived grassland","Weed control - fire; Exclude livestock; Cessation of fertiliser addition; Supplementary planting - groundstorey species","50","0.079","0.704","1"
+"Euc Woodland","Depleted derived grassland","Diverse woodland regeneration","Weed control - chemical, low impact, spot spraying; Habitat - Retention and protection of ground layer habitat and fauna refugia (logs, rocks); Revegetation - midstorey species; Revegetation - overstorey species; Exclude livestock; Protection from browsing fauna (native or introduced); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Fire - reinstate and maintain appropriate regime; Weed control - fire; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Ongoing maintenance, monitoring and adaptive management; Restore soil nutrient balance (scalping or other method); Cessation of fertiliser addition","10","0.095","0.454","0.997"
+"Euc Woodland","Depleted derived grassland","Diverse woodland regeneration","Weed control - chemical, low impact, spot spraying; Habitat - Retention and protection of ground layer habitat and fauna refugia (logs, rocks); Revegetation - midstorey species; Revegetation - overstorey species; Exclude livestock; Protection from browsing fauna (native or introduced); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Fire - reinstate and maintain appropriate regime; Weed control - fire; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Ongoing maintenance, monitoring and adaptive management; Restore soil nutrient balance (scalping or other method); Cessation of fertiliser addition","25","0.22","0.679","0.972"
+"Euc Woodland","Depleted derived grassland","Diverse woodland regeneration","Weed control - chemical, low impact, spot spraying; Habitat - Retention and protection of ground layer habitat and fauna refugia (logs, rocks); Revegetation - midstorey species; Revegetation - overstorey species; Exclude livestock; Protection from browsing fauna (native or introduced); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Fire - reinstate and maintain appropriate regime; Weed control - fire; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Ongoing maintenance, monitoring and adaptive management; Restore soil nutrient balance (scalping or other method); Cessation of fertiliser addition","50","0.022","0.846","1"
+"Euc Woodland","Depleted derived grassland","Low diversity regeneration","Revegetation - overstorey species (high density); Cessation of fertiliser addition","10","0.291","0.699","0.922"
+"Euc Woodland","Depleted derived grassland","Low diversity regeneration","Revegetation - overstorey species (high density); Cessation of fertiliser addition","25","0.493","0.86","0.982"
+"Euc Woodland","Depleted derived grassland","Low diversity regeneration","Revegetation - overstorey species (high density); Cessation of fertiliser addition","50","0.517","0.959","1"
+"Euc Woodland","Depleted derived grassland","Moderate diversity regeneration","Weed control - chemical, low impact, spot spraying; Habitat - Retention and protection of ground layer habitat and fauna refugia (logs, rocks); Revegetation - midstorey species; Revegetation - overstorey species; Exclude livestock; Protection from browsing fauna (native or introduced); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Fire - reinstate and maintain appropriate regime; Weed control - fire; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Ongoing maintenance, monitoring and adaptive management; Restore soil nutrient balance (scalping or other method); Cessation of fertiliser addition","10","0.189","0.513","0.902"
+"Euc Woodland","Depleted derived grassland","Moderate diversity regeneration","Weed control - chemical, low impact, spot spraying; Habitat - Retention and protection of ground layer habitat and fauna refugia (logs, rocks); Revegetation - midstorey species; Revegetation - overstorey species; Exclude livestock; Protection from browsing fauna (native or introduced); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Fire - reinstate and maintain appropriate regime; Weed control - fire; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Ongoing maintenance, monitoring and adaptive management; Restore soil nutrient balance (scalping or other method); Cessation of fertiliser addition","25","0.323","0.768","0.972"
+"Euc Woodland","Depleted derived grassland","Moderate diversity regeneration","Weed control - chemical, low impact, spot spraying; Habitat - Retention and protection of ground layer habitat and fauna refugia (logs, rocks); Revegetation - midstorey species; Revegetation - overstorey species; Exclude livestock; Protection from browsing fauna (native or introduced); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Fire - reinstate and maintain appropriate regime; Weed control - fire; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Ongoing maintenance, monitoring and adaptive management; Restore soil nutrient balance (scalping or other method); Cessation of fertiliser addition","50","0.262","0.938","1"
+"Euc Woodland","Diverse derived grassland","Diverse woodland regeneration","Revegetation - overstorey species; Protection from browsing fauna (native or introduced); Weed control - chemical, low impact, spot spraying; Revegetation - midstorey species; Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Exclude livestock; Fire - reinstate and maintain appropriate regime; Protect soil and groundlayer from disturbance","10","0.204","0.658","0.93"
+"Euc Woodland","Diverse derived grassland","Diverse woodland regeneration","Revegetation - overstorey species; Protection from browsing fauna (native or introduced); Weed control - chemical, low impact, spot spraying; Revegetation - midstorey species; Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Exclude livestock; Fire - reinstate and maintain appropriate regime; Protect soil and groundlayer from disturbance","25","0.422","0.834","0.981"
+"Euc Woodland","Diverse derived grassland","Diverse woodland regeneration","Revegetation - overstorey species; Protection from browsing fauna (native or introduced); Weed control - chemical, low impact, spot spraying; Revegetation - midstorey species; Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Exclude livestock; Fire - reinstate and maintain appropriate regime; Protect soil and groundlayer from disturbance","50","0.377","0.951","1"
+"Euc Woodland","Diverse derived grassland","Moderate diversity regeneration","Revegetation - overstorey species; Protection from browsing fauna (native or introduced); Weed control - chemical, low impact, spot spraying; Revegetation - midstorey species; Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Exclude livestock; Fire - reinstate and maintain appropriate regime; Protect soil and groundlayer from disturbance","10","0.077","0.633","0.915"
+"Euc Woodland","Diverse derived grassland","Moderate diversity regeneration","Revegetation - overstorey species; Protection from browsing fauna (native or introduced); Weed control - chemical, low impact, spot spraying; Revegetation - midstorey species; Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Exclude livestock; Fire - reinstate and maintain appropriate regime; Protect soil and groundlayer from disturbance","25","0.238","0.801","0.978"
+"Euc Woodland","Diverse derived grassland","Moderate diversity regeneration","Revegetation - overstorey species; Protection from browsing fauna (native or introduced); Weed control - chemical, low impact, spot spraying; Revegetation - midstorey species; Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Exclude livestock; Fire - reinstate and maintain appropriate regime; Protect soil and groundlayer from disturbance","50","0.209","0.916","1"
+"Euc Woodland","Diverse woodland regeneration","Modified woodland","Supplementary planting - groundstorey species; Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Cultural management, custodianship and self-determination; Control feral predators (including reintroduction of native predators)","10","0","0.055","0.986"
+"Euc Woodland","Diverse woodland regeneration","Modified woodland","Supplementary planting - groundstorey species; Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Cultural management, custodianship and self-determination; Control feral predators (including reintroduction of native predators)","25","0.012","0.237","0.958"
+"Euc Woodland","Diverse woodland regeneration","Modified woodland","Supplementary planting - groundstorey species; Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Cultural management, custodianship and self-determination; Control feral predators (including reintroduction of native predators)","50","0.034","0.87","1"
+"Euc Woodland","Diverse woodland regeneration","Reference woodland","Supplementary planting - groundstorey species; Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Exclude livestock; Cultural management, custodianship and self-determination; Control feral predators (including reintroduction of native predators); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals')","10","0.002","0.319","0.997"
+"Euc Woodland","Diverse woodland regeneration","Reference woodland","Supplementary planting - groundstorey species; Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Exclude livestock; Cultural management, custodianship and self-determination; Control feral predators (including reintroduction of native predators); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals')","25","0.007","0.384","0.988"
+"Euc Woodland","Diverse woodland regeneration","Reference woodland","Supplementary planting - groundstorey species; Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Exclude livestock; Cultural management, custodianship and self-determination; Control feral predators (including reintroduction of native predators); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals')","50","0.032","0.509","0.947"
+"Euc Woodland","Highly modified woodland","Modified woodland","Supplementary planting - groundstorey species; Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - midstorey species; Weed control - various methods (manual, chemical, other); Fire - reinstate and maintain appropriate regime; Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Control feral predators (including reintroduction of native predators); Weed control - appropriate monitoring, surveilance and control","10","0.065","0.392","0.965"
+"Euc Woodland","Highly modified woodland","Modified woodland","Supplementary planting - groundstorey species; Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - midstorey species; Weed control - various methods (manual, chemical, other); Fire - reinstate and maintain appropriate regime; Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Control feral predators (including reintroduction of native predators); Weed control - appropriate monitoring, surveilance and control","25","0.219","0.62","0.971"
+"Euc Woodland","Highly modified woodland","Modified woodland","Supplementary planting - groundstorey species; Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - midstorey species; Weed control - various methods (manual, chemical, other); Fire - reinstate and maintain appropriate regime; Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Control feral predators (including reintroduction of native predators); Weed control - appropriate monitoring, surveilance and control","50","0.155","0.809","1"
+"Euc Woodland","Low diversity regeneration","Highly modified woodland","Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Livestock grazing (unregulated, set-stock, continuous)","10","0.001","0.323","0.997"
+"Euc Woodland","Low diversity regeneration","Highly modified woodland","Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Livestock grazing (unregulated, set-stock, continuous)","25","0.005","0.404","0.988"
+"Euc Woodland","Low diversity regeneration","Highly modified woodland","Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Livestock grazing (unregulated, set-stock, continuous)","50","0.037","0.571","0.96"
+"Euc Woodland","Low diversity regeneration","Moderate diversity regeneration","Exclude livestock  
+Thinning of saplings to EVC density   
+Direct seed or plant diverse EVC shrub species  
+Protection from browsing fauna  
+Pest fauna management and monitoring  
+Reinstate appropriate fire regimes","10","0.219","0.623","0.927"
+"Euc Woodland","Low diversity regeneration","Moderate diversity regeneration","Exclude livestock  
+Thinning of saplings to EVC density   
+Direct seed or plant diverse EVC shrub species  
+Protection from browsing fauna  
+Pest fauna management and monitoring  
+Reinstate appropriate fire regimes","25","0.408","0.801","0.988"
+"Euc Woodland","Low diversity regeneration","Moderate diversity regeneration","Exclude livestock  
+Thinning of saplings to EVC density   
+Direct seed or plant diverse EVC shrub species  
+Protection from browsing fauna  
+Pest fauna management and monitoring  
+Reinstate appropriate fire regimes","50","0.363","0.938","1"
+"Euc Woodland","Low diversity regeneration","Modified woodland","Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Revegetation - groundstorey species; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime","10","0","0.177","0.998"
+"Euc Woodland","Low diversity regeneration","Modified woodland","Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Revegetation - groundstorey species; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime","25","0.001","0.241","0.991"
+"Euc Woodland","Low diversity regeneration","Modified woodland","Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Revegetation - groundstorey species; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime","50","0.009","0.388","0.955"
+"Euc Woodland","Moderate diversity regeneration","Modified woodland","Supplementary planting - groundstorey species; Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Cultural management, custodianship and self-determination; Control feral predators (including reintroduction of native predators)","10","0.001","0.27","0.987"
+"Euc Woodland","Moderate diversity regeneration","Modified woodland","Supplementary planting - groundstorey species; Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Cultural management, custodianship and self-determination; Control feral predators (including reintroduction of native predators)","25","0.004","0.343","0.972"
+"Euc Woodland","Moderate diversity regeneration","Modified woodland","Supplementary planting - groundstorey species; Thinning overstorey (selective removal of saplings or non-hollow bearing trees); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Cultural management, custodianship and self-determination; Control feral predators (including reintroduction of native predators)","50","0.028","0.49","0.944"
+"Euc Woodland","Modified woodland","Reference woodland","Supplementary planting - groundstorey species; Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveilance and control; Cultural management, custodianship and self-determination","10","0.107","0.545","0.939"
+"Euc Woodland","Modified woodland","Reference woodland","Supplementary planting - groundstorey species; Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveilance and control; Cultural management, custodianship and self-determination","25","0.25","0.708","0.984"
+"Euc Woodland","Modified woodland","Reference woodland","Supplementary planting - groundstorey species; Habitat - Addition of aboreal habitat (nest boxes, artificial hollows); Supplementary planting - overstorey species; Supplementary planting - midstorey species; Weed control - chemical, low impact, spot spraying; Fire - reinstate and maintain appropriate regime; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveilance and control; Cultural management, custodianship and self-determination","50","0.221","0.889","1"
+"Euc Woodland","Removed","Diverse derived grassland","Revegetation - overstorey species; Revegetation - midstorey species; Cessation of cropping/cultivation; Cessation of fertiliser addition; Weed control - various methods (manual, chemical, other); Protection from browsing fauna (native or introduced)","10","0.018","0.326","0.999"
+"Euc Woodland","Removed","Diverse derived grassland","Revegetation - overstorey species; Revegetation - midstorey species; Cessation of cropping/cultivation; Cessation of fertiliser addition; Weed control - various methods (manual, chemical, other); Protection from browsing fauna (native or introduced)","25","0.147","0.495","0.957"
+"Euc Woodland","Removed","Diverse derived grassland","Revegetation - overstorey species; Revegetation - midstorey species; Cessation of cropping/cultivation; Cessation of fertiliser addition; Weed control - various methods (manual, chemical, other); Protection from browsing fauna (native or introduced)","50","0.043","0.76","1"
+"Grassy Mallee","Cropping and exotic pastures","Diverse mallee regeneration","Cease cultivation; Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species; Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","10","0.006","0.061","0.49"
+"Grassy Mallee","Cropping and exotic pastures","Diverse mallee regeneration","Cease cultivation; Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species; Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","25","0.038","0.161","0.531"
+"Grassy Mallee","Cropping and exotic pastures","Diverse mallee regeneration","Cease cultivation; Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species; Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","50","0.031","0.45","1"
+"Grassy Mallee","Cropping and exotic pastures","Low diversity mallee regeneration","Cease cultivation; Revegetation - overstorey species or allow natural regeneration; Revegetation - groundstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.092","0.428","0.821"
+"Grassy Mallee","Cropping and exotic pastures","Low diversity mallee regeneration","Cease cultivation; Revegetation - overstorey species or allow natural regeneration; Revegetation - groundstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.166","0.612","0.828"
+"Grassy Mallee","Cropping and exotic pastures","Low diversity mallee regeneration","Cease cultivation; Revegetation - overstorey species or allow natural regeneration; Revegetation - groundstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.139","0.784","0.997"
+"Grassy Mallee","Cropping and exotic pastures","Moderate diversity mallee regeneration","Cease cultivation; Revegetation - overstorey species or allow natural regeneration; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.018","0.162","0.834"
+"Grassy Mallee","Cropping and exotic pastures","Moderate diversity mallee regeneration","Cease cultivation; Revegetation - overstorey species or allow natural regeneration; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.105","0.459","0.879"
+"Grassy Mallee","Cropping and exotic pastures","Moderate diversity mallee regeneration","Cease cultivation; Revegetation - overstorey species or allow natural regeneration; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.093","0.833","1"
+"Grassy Mallee","Diverse mallee regeneration","Reference mallee","Ongoing maintenance, monitoring and adaptive management","10","0.058","0.594","0.935"
+"Grassy Mallee","Diverse mallee regeneration","Reference mallee","Ongoing maintenance, monitoring and adaptive management","25","0.095","0.632","0.912"
+"Grassy Mallee","Diverse mallee regeneration","Reference mallee","Ongoing maintenance, monitoring and adaptive management","50","0.203","0.687","0.89"
+"Grassy Mallee","Diverse mallee regeneration","Substantially Intact mallee","Ongoing maintenance, monitoring and adaptive management","10","0","0.343","0.78"
+"Grassy Mallee","Diverse mallee regeneration","Substantially Intact mallee","Ongoing maintenance, monitoring and adaptive management","25","0.005","0.402","0.822"
+"Grassy Mallee","Diverse mallee regeneration","Substantially Intact mallee","Ongoing maintenance, monitoring and adaptive management","50","0.336","0.692","0.964"
+"Grassy Mallee","Grazed paddock","Diverse mallee regeneration","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species; Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","10","0.008","0.254","0.762"
+"Grassy Mallee","Grazed paddock","Diverse mallee regeneration","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species; Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","25","0.113","0.463","0.859"
+"Grassy Mallee","Grazed paddock","Diverse mallee regeneration","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species; Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","50","0.308","0.701","1"
+"Grassy Mallee","Grazed paddock","Low diversity mallee regeneration","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species","10","0.085","0.305","0.77"
+"Grassy Mallee","Grazed paddock","Low diversity mallee regeneration","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species","25","0.436","0.69","0.911"
+"Grassy Mallee","Grazed paddock","Low diversity mallee regeneration","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species","50","0.496","0.976","1"
+"Grassy Mallee","Grazed paddock","Moderate diversity mallee regeneration","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species; Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","10","0.081","0.282","0.819"
+"Grassy Mallee","Grazed paddock","Moderate diversity mallee regeneration","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species; Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","25","0.159","0.536","0.948"
+"Grassy Mallee","Grazed paddock","Moderate diversity mallee regeneration","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species; Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","50","0.187","0.704","1"
+"Grassy Mallee","Low diversity mallee regeneration","Moderate diversity mallee regeneration","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species","10","0.057","0.349","0.757"
+"Grassy Mallee","Low diversity mallee regeneration","Moderate diversity mallee regeneration","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species","25","0.152","0.678","0.897"
+"Grassy Mallee","Low diversity mallee regeneration","Moderate diversity mallee regeneration","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species","50","0.205","0.924","1"
+"Grassy Mallee","Mallee canopy only","Substantially intact mallee","Exclude livestock  
+Revegetation of understorey and midstorey (tubestock and seed addition)  
+Active weed management and monitoring (fire, chemical and/or mechanical)  
+Manage total grazing pressure  
+Manage pest fauna  
+Reinstate appropriate fire regime  
+Cultural management","10","0.103","0.347","0.845"
+"Grassy Mallee","Mallee canopy only","Substantially intact mallee","Exclude livestock  
+Revegetation of understorey and midstorey (tubestock and seed addition)  
+Active weed management and monitoring (fire, chemical and/or mechanical)  
+Manage total grazing pressure  
+Manage pest fauna  
+Reinstate appropriate fire regime  
+Cultural management","25","0.385","0.644","0.876"
+"Grassy Mallee","Mallee canopy only","Substantially intact mallee","Exclude livestock  
+Revegetation of understorey and midstorey (tubestock and seed addition)  
+Active weed management and monitoring (fire, chemical and/or mechanical)  
+Manage total grazing pressure  
+Manage pest fauna  
+Reinstate appropriate fire regime  
+Cultural management","50","0.432","0.909","1"
+"Grassy Mallee","Moderate diversity mallee regeneration","Diverse mallee regeneration","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","10","0.137","0.598","0.809"
+"Grassy Mallee","Moderate diversity mallee regeneration","Diverse mallee regeneration","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","25","0.371","0.801","0.967"
+"Grassy Mallee","Moderate diversity mallee regeneration","Diverse mallee regeneration","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Reintroduce native fauna (including native predators); Restore soil nutrient balance (scalping or other method); Restore soil structure and hydrology (reduce erosion, increase resource retention, infiltration); Cultural management, custodianship and self-determination; Fire - reinstate and maintain appropriate regime","50","0.433","0.99","1"
+"Grassy Mallee","Moderate diversity mallee regeneration","Substantially Intact mallee","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species","10","0","0.382","0.785"
+"Grassy Mallee","Moderate diversity mallee regeneration","Substantially Intact mallee","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species","25","0.005","0.554","0.892"
+"Grassy Mallee","Moderate diversity mallee regeneration","Substantially Intact mallee","Revegetation - overstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Revegetation - groundstorey species","50","0.12","0.771","0.994"
+"Grassy Mallee","Removed","Low diversity mallee regeneration","Revegetation - overstorey species or allow natural regeneration; Revegetation - groundstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.015","0.114","0.617"
+"Grassy Mallee","Removed","Low diversity mallee regeneration","Revegetation - overstorey species or allow natural regeneration; Revegetation - groundstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.095","0.287","0.687"
+"Grassy Mallee","Removed","Low diversity mallee regeneration","Revegetation - overstorey species or allow natural regeneration; Revegetation - groundstorey species; Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.083","0.667","1"
+"Grassy Mallee","Scattered mallee with modified understorey","Diverse mallee regeneration","Exclude livestock  
+Plant overstorey and understorey species  
+Pest control  
+Weed control  
+Re-introduce native fauna  
+Restore soil structure and nutrients  
+Cultural management  
+Manage native herbivore abundance","10","0.044","0.303","0.985"
+"Grassy Mallee","Scattered mallee with modified understorey","Diverse mallee regeneration","Exclude livestock  
+Plant overstorey and understorey species  
+Pest control  
+Weed control  
+Re-introduce native fauna  
+Restore soil structure and nutrients  
+Cultural management  
+Manage native herbivore abundance","25","0.316","0.602","0.853"
+"Grassy Mallee","Scattered mallee with modified understorey","Diverse mallee regeneration","Exclude livestock  
+Plant overstorey and understorey species  
+Pest control  
+Weed control  
+Re-introduce native fauna  
+Restore soil structure and nutrients  
+Cultural management  
+Manage native herbivore abundance","50","0.236","0.863","1"
+"Grassy Mallee","Substantially intact mallee","Reference mallee","Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)   
+Add habitat structures (logs, nestboxes, rocks)   
+Supplementary overstorey planting (if needed)   
+Manage total grazing pressure   
+Manage pest fauna   
+Weed control (spot spraying) and monitoring   
+Reinstate appropriate fire regime   
+Cultural management","10","0.124","0.541","0.921"
+"Grassy Mallee","Substantially intact mallee","Reference mallee","Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)   
+Add habitat structures (logs, nestboxes, rocks)   
+Supplementary overstorey planting (if needed)   
+Manage total grazing pressure   
+Manage pest fauna   
+Weed control (spot spraying) and monitoring   
+Reinstate appropriate fire regime   
+Cultural management","25","0.181","0.58","0.9"
+"Grassy Mallee","Substantially intact mallee","Reference mallee","Revegetation of understorey (supplementary diverse shrubs, grasses, forbs)   
+Add habitat structures (logs, nestboxes, rocks)   
+Supplementary overstorey planting (if needed)   
+Manage total grazing pressure   
+Manage pest fauna   
+Weed control (spot spraying) and monitoring   
+Reinstate appropriate fire regime   
+Cultural management","50","0.318","0.646","0.87"
+"Tussock Grassland","Cultivated grassland","Oldfield grassland","Stop cultivation  
+Livestock grazing (any intensity)","10","0.258","0.63","0.883"
+"Tussock Grassland","Cultivated grassland","Oldfield grassland","Stop cultivation  
+Livestock grazing (any intensity)","25","0.382","0.711","0.941"
+"Tussock Grassland","Cultivated grassland","Oldfield grassland","Stop cultivation  
+Livestock grazing (any intensity)","50","0.379","0.792","0.999"
+"Tussock Grassland","Cultivated grassland","Species rich native grassland","Reseed C4 grasses (after fire pre-treatment of site)  
+Reintroduce cool burn or Cultural fire pre and post seeding  
+Low impact weed control (spot spraying, remove boxthorn)  
+Re-planting for species that do not establish from seed, and other species as required  
+Rebalancing of soil nutrients such as via scalping  
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","10","0.069","0.324","0.882"
+"Tussock Grassland","Cultivated grassland","Species rich native grassland","Reseed C4 grasses (after fire pre-treatment of site)  
+Reintroduce cool burn or Cultural fire pre and post seeding  
+Low impact weed control (spot spraying, remove boxthorn)  
+Re-planting for species that do not establish from seed, and other species as required  
+Rebalancing of soil nutrients such as via scalping  
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","25","0.098","0.458","0.902"
+"Tussock Grassland","Cultivated grassland","Species rich native grassland","Reseed C4 grasses (after fire pre-treatment of site)  
+Reintroduce cool burn or Cultural fire pre and post seeding  
+Low impact weed control (spot spraying, remove boxthorn)  
+Re-planting for species that do not establish from seed, and other species as required  
+Rebalancing of soil nutrients such as via scalping  
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","50","0.083","0.528","1"
+"Tussock Grassland","Highly modified mixed native/ exotic grassland","Species poor grassland","Remove fencing  
+Frequent livestock grazing or fire","10","0.197","0.553","0.87"
+"Tussock Grassland","Highly modified mixed native/ exotic grassland","Species poor grassland","Remove fencing  
+Frequent livestock grazing or fire","25","0.273","0.637","0.94"
+"Tussock Grassland","Highly modified mixed native/ exotic grassland","Species poor grassland","Remove fencing  
+Frequent livestock grazing or fire","50","0.218","0.762","0.999"
+"Tussock Grassland","Highly modified mixed native/ exotic grassland","Species rich native grassland","Low impact weed control (spot spraying)  
+Reduce soil nutrients via scalp or use a crop or graze or wait for nutrients to decrease  
+Re-seeding over 5 years (add C4 grasses after fire pre-treatment of site)  
+Re-planting for species that do not establish from seed, and other species as required  
+Mulching (if needed)  
+Add habitat (logs, rocks) after 3 - 4 years  
+Reintroduce cultural fire/ cool burns after 4 - 5 years (but burn sooner to reduce soil nutrients)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","10","0.089","0.405","0.948"
+"Tussock Grassland","Highly modified mixed native/ exotic grassland","Species rich native grassland","Low impact weed control (spot spraying)  
+Reduce soil nutrients via scalp or use a crop or graze or wait for nutrients to decrease  
+Re-seeding over 5 years (add C4 grasses after fire pre-treatment of site)  
+Re-planting for species that do not establish from seed, and other species as required  
+Mulching (if needed)  
+Add habitat (logs, rocks) after 3 - 4 years  
+Reintroduce cultural fire/ cool burns after 4 - 5 years (but burn sooner to reduce soil nutrients)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","25","0.194","0.547","0.929"
+"Tussock Grassland","Highly modified mixed native/ exotic grassland","Species rich native grassland","Low impact weed control (spot spraying)  
+Reduce soil nutrients via scalp or use a crop or graze or wait for nutrients to decrease  
+Re-seeding over 5 years (add C4 grasses after fire pre-treatment of site)  
+Re-planting for species that do not establish from seed, and other species as required  
+Mulching (if needed)  
+Add habitat (logs, rocks) after 3 - 4 years  
+Reintroduce cultural fire/ cool burns after 4 - 5 years (but burn sooner to reduce soil nutrients)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","50","0.109","0.692","1"
+"Tussock Grassland","Oldfield grassland","Species rich native grassland","Reseed C4 grasses (after fire pre-treatment of site)  
+Reintroduce cool burn or Cultural fire pre and post seeding  
+Low impact weed control (spot spraying, remove boxthorn)  
+Re-planting for species that do not establish from seed, and other species as required  
+Rebalancing of soil nutrients such as via scalping  
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","10","0.061","0.351","0.923"
+"Tussock Grassland","Oldfield grassland","Species rich native grassland","Reseed C4 grasses (after fire pre-treatment of site)  
+Reintroduce cool burn or Cultural fire pre and post seeding  
+Low impact weed control (spot spraying, remove boxthorn)  
+Re-planting for species that do not establish from seed, and other species as required  
+Rebalancing of soil nutrients such as via scalping  
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","25","0.128","0.543","0.935"
+"Tussock Grassland","Oldfield grassland","Species rich native grassland","Reseed C4 grasses (after fire pre-treatment of site)  
+Reintroduce cool burn or Cultural fire pre and post seeding  
+Low impact weed control (spot spraying, remove boxthorn)  
+Re-planting for species that do not establish from seed, and other species as required  
+Rebalancing of soil nutrients such as via scalping  
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","50","0.118","0.704","1"
+"Tussock Grassland","Removed","Species rich native grassland","Reseed C4 grasses (after fire pre-treatment of site)  
+Reintroduce cool burn or Cultural fire pre and post seeding  
+Low impact weed control (spot spraying, remove boxthorn)  
+Re-planting for species that do not establish from seed, and other species as required  
+Rebalancing of soil nutrients such as via scalping  
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","10","0.064","0.292","0.766"
+"Tussock Grassland","Removed","Species rich native grassland","Reseed C4 grasses (after fire pre-treatment of site)  
+Reintroduce cool burn or Cultural fire pre and post seeding  
+Low impact weed control (spot spraying, remove boxthorn)  
+Re-planting for species that do not establish from seed, and other species as required  
+Rebalancing of soil nutrients such as via scalping  
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","25","0.099","0.397","0.822"
+"Tussock Grassland","Removed","Species rich native grassland","Reseed C4 grasses (after fire pre-treatment of site)  
+Reintroduce cool burn or Cultural fire pre and post seeding  
+Low impact weed control (spot spraying, remove boxthorn)  
+Re-planting for species that do not establish from seed, and other species as required  
+Rebalancing of soil nutrients such as via scalping  
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","50","0.101","0.463","0.995"
+"Tussock Grassland","Species poor grassland","Species rich native grassland","Remove set stocking and change to conservation grazing or exclude livestock completely  
+Low impact weed control (spot spraying)  
+may be needed in high rainfall areas only.  
+Cool burn or Cultural fire pre and post seeding  
+Re-seeding of C4 grasses (after fire pre-treatment of site)  
+Supplementary planting for hard to establish species, and other species as required   
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","10","0.179","0.521","0.884"
+"Tussock Grassland","Species poor grassland","Species rich native grassland","Remove set stocking and change to conservation grazing or exclude livestock completely  
+Low impact weed control (spot spraying)  
+may be needed in high rainfall areas only.  
+Cool burn or Cultural fire pre and post seeding  
+Re-seeding of C4 grasses (after fire pre-treatment of site)  
+Supplementary planting for hard to establish species, and other species as required   
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","25","0.229","0.653","0.964"
+"Tussock Grassland","Species poor grassland","Species rich native grassland","Remove set stocking and change to conservation grazing or exclude livestock completely  
+Low impact weed control (spot spraying)  
+may be needed in high rainfall areas only.  
+Cool burn or Cultural fire pre and post seeding  
+Re-seeding of C4 grasses (after fire pre-treatment of site)  
+Supplementary planting for hard to establish species, and other species as required   
+Add habitat (logs, rocks)  
+Reintroduce native fauna  
+In scalded areas add chariot wheels (*Marieana cheelii*)","50","0.168","0.788","1"
+"Tussock Grassland","Species rich native grassland","Reference grassland","Cultural custodianship, including sustainable harvest of plants and animals  
+Species re-introductions e.g. dingo reintroduction to re-balance predators in landscape   
+Planting and seeding of native species","10","0.085","0.509","0.949"
+"Tussock Grassland","Species rich native grassland","Reference grassland","Cultural custodianship, including sustainable harvest of plants and animals  
+Species re-introductions e.g. dingo reintroduction to re-balance predators in landscape   
+Planting and seeding of native species","25","0.175","0.631","0.961"
+"Tussock Grassland","Species rich native grassland","Reference grassland","Cultural custodianship, including sustainable harvest of plants and animals  
+Species re-introductions e.g. dingo reintroduction to re-balance predators in landscape   
+Planting and seeding of native species","50","0.081","0.788","1"

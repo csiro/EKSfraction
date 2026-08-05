@@ -1,0 +1,13 @@
+## R package reference generated from DESCRIPTION metadata
+citation(auto = meta)
+
+# article
+bibentry(
+  bibtype = "article",
+  author  = c(person(c("Geoffrey", "R."), "Hosack")),
+  journal =  "Bayesian Analysis",
+  title   = "Prior elicitation for generalised linear models and extensions",
+  year    = "2024",
+  note    = "Advance Publication 1--30",
+  url     = "https://doi.org/10.1214/24-BA1472"
+)

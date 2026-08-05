@@ -1,0 +1,306 @@
+---
+title: "Analysis of NCMMA"
+author: "Geoffrey R. Hosack"
+output: 
+  rmarkdown::html_document
+vignette: >
+  %\VignetteIndexEntry{Analysis of NCMMA 2024}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+bibliography: NCMMArefs.bib
+link-citations: TRUE
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+# Outline and Background
+
+This vignette analyses probabilistic elicitation data from the NCMMA Workshop facilitated by the CSIRO Ecological Knowledge System Project Team in November 2024. Experts predicted the fraction of sites that would transition from a beginning ecosystem state to a target end ecosystem state for a subset of years after deployment of a management action. The elicitation procedure used to develop predictive Bayesian generalised linear models (GLMs) is described by @Hosack2024. The experts nominated a lower minimum time for reporting the predicted transition fraction. Experts were also asked to provide predicted transition fractions at 25 years post deployment and in some cases also 100 years post deployment.
+
+The elicitation data are presented in Section [Elicitation Data for Predicted Transition Fractions]. The statistical model and analysis is described in Section [Model] followed by [Estimation and Prediction]. Individual predictions are graphically presented in Section [Individual Predictions] and aggregated predictions in Section [Bayesian Model Average Predictions]. The Section [Table of Predictions] provides unevaluated code to generate a summary table of predictions. The package vignette concludes with supporting [References].
+
+# Elicitation Data for Predicted Transition Fractions
+
+To access the aliased NCMMA workshop data, first load the `EKSfraction` R package.
+
+```{r setup}
+library(EKSfraction)
+```
+
+The NCMMA dataset can then be loaded into the session. *See `?NCMMA2024` for information about this dataset*.
+
+```{r}
+data(NCMMA2024)
+dat <- NCMMA2024
+
+# create model ID based on concatenation of ecoystem, beginning state, ending
+# state, driver(s)
+dat$model <- paste(dat$EcosystemType, dat$StartingState, dat$EndingState,
+                   dat$Driver)
+
+# remove elicitation records with fewer than two transition times
+# record IDs defined by AliasID, EcosystemType, StatrtingState, EndingState, Driver
+recID <- apply(dat[ , c(
+  "AliasID",        "EcosystemType",  "StartingState",  "EndingState",    "Driver"
+)], 1, paste, collapse = "_")
+summary(as.numeric(table(recID)))
+rid.tab <- table(recID)
+rid.ones <- names(rid.tab)[rid.tab == 1]
+dat <- dat[!(recID%in%rid.ones), ]
+
+# add two spaces preceding "\n" for knitr rendering of markdown
+dat$Driver <- gsub("\n", "  \n", dat$Driver)
+```
+
+Let $M_i$ with $i \in \{1, 2, \ldots,  L\}$ denote the alternative models that address the assessed permutations of ecosystem state, beginning state, ending state and driver(s). Let $A_i = \{1, 2, \ldots, n_i\}$ denote the set of $n_i$ experts that contributed assessments for model $M_i$. The NCMMA dataset includes elicitation data from `r length(unique(dat$AliasID))` experts. Each record represents a prediction where an expert entered two points to bound their predicted one-third central probability interval for the fraction of sites that would transition from the beginning to the ending state in a given year post deployment of the driver(s). These data include expert assessments that elicited two or three 1/3 central credible intervals for the fraction of sites that transitioned by different years given model $M_i$.
+
+
+# Model
+
+## Bayesian GLM
+
+The likelihood function for the number of sites $y$ that transition at time $t$ out of $n_s$ sites is Binomial with probability of transition $p_t$. The link function is the complementary log log. If an expert assessment $a \in A_m$ provided predictions at three separate timepoints (years) for $M_i$ with $i \in \{1, 2, \ldots,  L\}$, then a quadratic polynomial was fit to their elicited data. If instead the expert provided predictions at only two separate timepoints, then a linear trend was fit to their elicited data.  Each expert has the following model for $n_y$ binomial observations:
+$$
+\begin{gather}
+y_i \mid a \sim \mathrm{Binomial}(n_s, p_i \mid a), \quad i = 1, \ldots, n_y,\\
+\mathrm{cloglog}(p \mid a) = X_a\beta_a, \\
+\beta_a \sim N(\delta_a, \Sigma_a).
+\end{gather}
+$$
+The subscript $a$ denotes dependence on a given expert's assessments. The unknown vector of coefficients $\beta_a$ has a mulitvariate normal prior with mean $\delta_a$ and covariance matrix $\Sigma_a$. If the expert provided two predictions at two time points, $t_1$ and $t_2$, then
+$$
+X_a = 
+\left[
+\begin{matrix}
+1 & t_1 \\
+1 & t_2 
+\end{matrix}
+\right],
+$$
+whereas if the expert provides three prediction time points,
+$$
+X_a = 
+\left[
+\begin{matrix}
+1 & t_1 & t_1^2 \\
+1 & t_2 & t_2^2 \\
+1 & t_3 & t_3^2  
+\end{matrix}
+\right].
+$$
+
+The Bayesian model average for $M_i$ is given by selecting each expert parameterised prior with equal probability to obtain the Gaussian mixture model,
+$$
+\beta \sim \sum_{a \in A_i} w_{a} N(\beta \mid \mu_a, \Sigma_a), \quad w_a = \frac{1}{|A_i|}, \quad \forall a \in A_i.
+$$
+
+## Expert predictions
+
+The expert predictions are translated into a multivariate normal prior for $\beta_a$ using the procedure presented in @Hosack2024. The experts predictions of a central credible interval induce a vector of means $m_a$ and diagonal covariance matrix $V_a$ at the design points in $X$. Using results in @Hosack2024, the multivariate normal prior is given by
+$$
+\delta_a = X^{-1}m_a\\
+\Sigma_a = X^{-1}V_aX^{-\top}.
+$$
+
+
+## Temporal Dependence Structure
+
+The prior elicitation procedure parameterises a multivariate normal prior for the unknown linear coefficients $\beta$. As shown by @Hosack2024, the expert predictions provided in different years are marginal predictions. A follow-up procedure to elicit dependence among predictions is then available, as detailed by @Hosack2024, where time and resources are available. In the general case, experts are provided additional scenarios in a stagewise process to elicit dependence in their mean predictions that are captured in the elicited multivariate normal covariance matrix $V$. The elicitation procedure parametrises dependence using a canonical vine dependence structure. If not all stages are progressed then truncated canonical vines document assumptions of independence. If no elicitations for dependence occur then the truncated canonical vine dependence model reduces to the assumption of an independent conditional means prior (ICMP) assumption in the Bayesian GLM. The ICMP assumption corresponds to a diagonal matrix $V$.
+
+In the NCCMA 2024 workshop, experts did not have enough time to permit elicitation of the dependence structure among their marginal means. However, as shown above in Section [Bayesian GLM], the application has a simple temporal covariate that provides the opportunity for the specification of an interpretable model of dependence across years of assessments. Therefore, a specific model of temporal dependence is included at the analysis stage. This model allows for positive off-diagonal entries in $V$ that decay towards zero as the duration between two assessments increases.
+
+The ICMP default assumption would specify that contributed assessments, conditional on the year of assessment, were effectively independent. Yet it would be expected that some information would be shared among assessments that are close to each other in time. On the other extreme, maximising dependence would suggest an autocorrelation of one, so that knowledge of the fraction of sites that transition in one year would mean that the fraction of sites that transition decades in the future would be known with high certainty.
+
+The specified temporal dependence model uses exponential autocorrelation, such that
+$$
+V_{ij} = V_{ii}^{1/2}V_{jj}^{1/2}\exp(-\rho | t_i - t_j| ),
+$$
+where $V_{ii}$ and $V_{jj}$ are the elicited marginal variances at assessments in years $t_i$ and $t_j$, $| t_i - t_j|$ is the duration in years between the assessments, and $\rho$ is the autocorrelation parameter. This specified temporal dependence structure could in principle be parameterised by expert elicitation using the procedure of @Hosack2024 applied applied in a single scenario that elicits parameter $\rho$ for each model $M_i$. This approach could be pursued, for example, in a future follow up elicitation session. For these analyses, in the absence of an expanded elicitation, the concept of ``effective range'' [e.g., @Banerjee2014] is instead used. The effective range is the duration of time in years such the autocorrelation decays to 0.05 and hence interpreted as effectively independent. The temporal dependence structure is set such that the effective range is met at 50 years ($\rho = 0.06$); durations longer than 50 years are considered effectively independent. 
+
+## Estimation and Prediction
+
+The expert predictions parameterised the multivariate normal priors using the estimation procedure in @Hosack2024 with supporting R package `eglm` [@Hosack2024a]. Model based predictions were then available for each expert. The model predictions were extended from one to one hundred years after deployment of the driver(s). In many cases, these predictions interpolate between expert predictions and also extrapolate beyond the experts' predictions. In some cases, these naive model predictions would be ecologically implausible; the minimum and maximum expert assessments are therefore plotted with all graphical results as a guide for possible extrapolation. 
+
+Below, the predictive posteriors for the fraction of sites that transition $p$ for each expert $a \in A_m$ are each plotted individually for all $m \in M$. Next, the Bayesian model average (BMA, see @Hoeting1999 for a tutorial) predictions are plotted for all $m \in M$. Each expert was assigned equal prior probabilities in the BMA predictions. 
+
+The percentiles of the predictive posteriors were estimated by Monte Carlo simulation. The following code chunk sets the number of simulations and sets the random seed for reproducibility.
+
+```{r}
+nsim <- 10000 # number of MC realisations for simulations
+set.seed(999)
+
+# temporal autocorrelation structure
+rho <- 0.06
+```
+
+## Category Specific Sequential Ordinal Model Interpretation
+
+The Bayesian GLM presented so far corresponds to a binomial GLM for the fraction of sites that transition from a beginning state to an ending state after the initiation of a project that implements a specified driver or set of drivers. It is now shown how the model additionally accommodates the case where there is an ordering of the beginning and ending states. For example, a forest ecosystem may have states of understory that could progress from highly modified to moderately modified to reference understory for a driver that rehabilitates understory. Let the first of these states correspond to the first ordinal level, the second to the second ordinal level and so on. The elicitations presented above for each state transition are then recast by taking the complementary probabilities as elicitations for the conditional probability of being in a state $l$ given that the state is at least $l$. This is a category specific sequential ordinal model. Introducing the assumption of conditional independence of the elicitation for each beginning state then induces a block diagonal structure for the elicited multivariate normal prior for the unknown $\beta$. It may then be of interest to predict the marginal probability of each ordinal level in each after project implementation. 
+
+A numerical example illustrates the category specific sequential model interpretation below. The model predictions are summarised by the following percentiles. The blue line shows the median (the 50\% percentile): the predicted fraction of sites that transition in a given year is equally likely to be above or below the blue line. The green lines show the 1/3 central credible interval (33.3\% and 66.7\% percentiles): the predicted fraction of sites that transition in a given year is equally likely to be above both green lines, between the two green lines, or below both green lines. Also plotted are the deciles (black dashed lines).
+
+
+```{r}
+edata1 <- data.frame(
+  AliasID = c(rep("expert1", 3), rep("expert2", 2)),
+  StartingState = rep("start", 5),
+  EndingState = rep("end", 5),
+  TransitionTime = c(1, 10, 100, 5, 25),
+ FracLo = c(0.10, 0.20, 0.30, 0.33, 0.70),
+ FracHi = c(0.15, 0.30, 0.50, 0.50, 0.80)
+)
+edata2 <- data.frame(
+  AliasID = c(rep("expert1", 3), rep("expert2", 2)),
+  StartingState = rep("start", 5),
+  EndingState = rep("end", 5),
+  TransitionTime = c(1, 10, 100, 5, 25),
+  FracLo = c(0.10/2, 0.20/2, 0.30/2, 0.33*1.1, 0.70*1.1),
+  FracHi = c(0.15/2, 0.30/2, 0.50/2, 0.50*1.1, 0.80*1.1)
+)
+
+
+```
+
+
+```{r}
+# category specific sequential ordinal model
+# conditional probabilities of being in a level
+# given that not in a lower level
+plotCurve(edata1, title = "Level 1 to Level 2")
+plotCurve(edata2, title = "Level 2 to Level 3")
+```
+
+```{r, fig.height=7*3}
+# category specific sequential ordinal model
+# marginal probabilities of each ordinal level
+edata.ls <- list(edata1, edata2)
+plotCurveMarginal(edata.ls, title = "")
+```
+
+# Individual Predictions
+
+This section plot expert and model predictions for each year post deployment of a driver or set of drivers (x-axes). The predictions are expressed in fraction of sites that transition at each timepoint post deployment (y-axes). Each plot shows the expert predicted tertiles (33.3\% and 66.7% percentiles) at each timepoint with contributed assessments. These elicited 1/3 central credible intervals appear as vertical black lines. The cyan mark in the upper left of each plot denotes the earliest year with a contributed assessment. The cyan mark in the lower right of each plot denotes the maximum year with a contributed assessment. The fitted model interpolates between these cyan marks and extrapolates outside the cyan marks. In some cases, the experts might have suggested that transitions beyond timepoints where they contributed assessments could be considered implausible.
+
+The model predictions are summarised by the following percentiles. The blue line shows the median (the 50\% percentile): the predicted fraction of sites that transition in a given year is equally likely to be above or below the blue line. The green lines show the 1/3 central credible interval (33.3\% and 66.7\% percentiles): the predicted fraction of sites that transition in a given year is equally likely to be above both green lines, between the two green lines, or below both green lines. Also plotted are  the deciles (black dashed lines). Note that the 1/3 central credible interval of the Bayesan GLM (green lines) exactly (up to Monte Carlo error) interpolate through the experts' elicited 1/3 central credible intervals (vertical black line segments).
+
+The results are alphabetically plotted by ecosystem type, beginning state, ending state, driver(s) and expert ID.
+
+```{r fig.height=7, fig.width=7,echo=FALSE,message=FALSE,results="asis", eval = TRUE}
+
+for (i in unique(dat$model)) {
+  
+  mod.dat <- dat[dat$model == i, ]
+  
+  # Individual assessments
+  u.experts <- unique(mod.dat$AliasID)
+  n.experts <- length(u.experts)
+
+  for (j in u.experts) {
+    
+    e.dat <- mod.dat[mod.dat$AliasID == j, ]
+    
+    cat("-----------------------------------------------------------------------",
+        "  \n", "  \n")
+    # modelled predictions
+    plotCurve(e.dat, j, nsim = nsim, 
+              projection = FALSE, logt = FALSE, rho = rho)
+    # elicited predictions
+    segments(e.dat$TransitionTime, e.dat$FracLo, 
+             e.dat$TransitionTime, e.dat$FracHi,
+             col = "black", lwd = 2)
+    # captioning
+    cat("  \n", "**Ecosystem Type:** ", e.dat$EcosystemType[1], "  \n",
+      "**Starting State**: ", e.dat$StartingState[1], "  \n",
+      "**Ending State**: ", e.dat$EndingState[1], "  \n",
+      "**Driver(s)**: ", e.dat$Driver[1], "  \n", "  \n"
+    )    
+    cat("-----------------------------------------------------------------------",
+      "  \n", "  \n")
+  }
+
+}
+
+```
+
+# Bayesian Model Average Predictions
+
+This section plots Bayesian model averaged predictions for each year post deployment of a driver or set of drivers (x-axes). The predictions are expressed in fraction of sites that transition at each timepoint post deployment (y-axes). The cyan marks in the upper left of each plot denotes the earliest years with contributed assessments from each expert. The cyan mark in the lower right of each plot denotes the maximum years with a contributed assessment from each experts. The fitted model interpolates between these cyan marks and extrapolates outside the cyan marks. In some cases, the experts might have suggested that transitions beyond timepoints where they contributed assessments could be considered implausible.
+
+The model predictions are summarised by the following percentiles. The blue line shows the median (the 50\% percentile): the predicted fraction of sites that transition in a given year is equally likely to be above or below the blue line. The green lines show the 1/3 central credible interval (33.3\% and 66.7\% percentiles): the predicted fraction of sites that transition in a given year is equally likely to be above both green lines, between the two green lines, or below both green lines. Also plotted are  the deciles (black dashed lines).
+
+The results are alphabetically plotted by ecosystem type, beginning state, ending state and driver(s).
+
+```{r fig.height=7, fig.width=7,echo=FALSE,message=FALSE,results="asis", eval = TRUE}
+
+# current.EcosystemType <- dat$EcosystemType[1]
+
+for (i in unique(dat$model)) {
+
+  mod.dat <- dat[dat$model == i, ]
+
+  # Aggregated Predictions
+  cat("-----------------------------------------------------------------------",
+      "  \n", "  \n")
+  plotCurve(mod.dat, "Bayesian Model Average", nsim = nsim,
+            projection = FALSE, logt = FALSE, rho = rho)
+  cat("  \n", "**Ecosystem Type:** ", mod.dat$EcosystemType[1], "  \n",
+    "**Starting State**: ", mod.dat$StartingState[1], "  \n",
+    "**Ending State**: ", mod.dat$EndingState[1], "  \n",
+    "**Driver(s)**: ", mod.dat$Driver[1], "  \n", "  \n"
+  )
+  cat("-----------------------------------------------------------------------",
+      "  \n", "  \n")
+}
+
+```
+
+# Table of Predictions
+
+The following code outputs a summary table of predictions that includes all Bayesian model averaged predictions. To construct this table change the code chunk from `eval = FALSE` to `eval = TRUE` and compile the vignette.
+
+
+```{r eval=TRUE}
+
+for (i in unique(dat$model)) {
+
+  mod.dat <- dat[dat$model == i, ]
+
+  tabi <- percentileTab(mod.dat, nsim = nsim, 
+                        projection = FALSE, 
+                        logt = FALSE,
+                        rho = rho)
+  Year <- c(10, 25, 50)
+  tabi <- cbind(Year, round(tabi[Year, ], 3))
+  tabi <- cbind(
+                mod.dat$EcosystemType[1], 
+                mod.dat$StartingState[1],
+                mod.dat$EndingState[1],
+                mod.dat$Driver[1],
+                tabi
+          )
+  colnames(tabi)[1:4] <- c(
+    "Ecosystem Type",
+    "Beginning State",
+    "Ending State",
+    "Driver(s)"
+  )
+  
+  if (i == unique(dat$model)[1]) {
+    tab <- tabi
+  } else{
+    tab <- rbind(tab, tabi)
+  }
+  
+}
+
+# save table to user specified directory
+write.csv(tab, file = "tableNCMMA2024.csv", row.names = FALSE)
+
+```
+
+# References
