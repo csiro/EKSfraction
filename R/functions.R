@@ -425,6 +425,7 @@ plotCurve <- function(edata, title = "Title", nsim = 1000, link = "cloglog",
 #' `FracHi` (higher tertile). All assessments should correspond to
 #' a single transition from a beginning ecosystem state to an end ecosystem
 #' state for a single driver (management action). Missing values not allowed.
+#' @param percentiles numeric vector of percentiles
 #' @param nsim numeric number of Monte Carlo realisations
 #' @param link character Link function, currently `cloglog`
 #' @param clip logical if `TRUE` then clip plot to maximum reported assessment time,

@@ -1,10 +1,11 @@
-#' Expert elicitation data for NCMMA workshop November 2024
+#' Expert elicitation data for NCCMA workshop November 2024
 #'
 #' A dataset containing the elicited data predicting the fraction of sites that
-#' transition following management actions by year post deployment.
+#' transition following management actions by year post deployment. This
+#' dataset uses state and driver naming convention finalised in August 2026.
 #'
-#' @format ## `NCMMA2024`
-#' A data frame with 654 rows and 9 variables
+#' @format ## `NCCMA2024`
+#' A data frame with 654 rows and 8 variables
 #' \describe{
 #'  \item{AliasID}{aliased identification code of expert}
 #'  \item{EcosystemType}{name of ecosystem type}
@@ -18,18 +19,19 @@
 #' }
 #' @docType data
 #' @keywords datasets
-#' @name NCMMA2024
+#' @name NCCMA2024
 #' @author CSIRO Ecological Knowledge System Project Team
-#' @usage data(NCMMA2024)
-"NCMMA2024"
+#' @usage data(NCCMA2024)
+"NCCMA2024"
 
 #' Expert elicitation data for BuMRG workshop November 2024
 #'
 #' A dataset containing the elicited data predicting the fraction of sites that
-#' transition following management actions by year post deployment.
+#' transition following management actions by year post deployment. This
+#' dataset uses state and driver naming convention finalised in August 2026.
 #'
 #' @format ## `BMRG2024`
-#' A data frame with 292 rows and 9 variables
+#' A data frame with 292 rows and 8 variables
 #' \describe{
 #'  \item{AliasID}{aliased identification code of expert}
 #'  \item{EcosystemType}{name of ecosystem type}

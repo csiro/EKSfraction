@@ -32,10 +32,16 @@ To access the aliased BMRG workshop data, first load the `EKSfraction` R package
 library(EKSfraction)
 ```
 
-The BMRG dataset can then be loaded into the session. *See `?BMRG2024` for information about this dataset*.
+Version 0.4.0 of the *EKSfraction* R package uses naming conventions for states and drivers finalised in August 2026. The following output displays the citation information and package version currently loaded in R.
 
 ```{r}
-data(BMRG2024)
+citation("EKSfraction")
+packageVersion("EKSfraction")
+```
+
+See `?BMRG2024` for information about the dataset.
+
+```{r}
 dat <- BMRG2024
 
 # create model ID based on concatenation of ecoystem, beginning state, ending

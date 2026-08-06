@@ -1,6 +1,6 @@
 # LICENSE
 
-Copyright (c) 2025 Commonwealth Scientific and Industrial Research Organisation 
+Copyright (c) 2026 Commonwealth Scientific and Industrial Research Organisation 
 (CSIRO) ABN 41 687 119 230.
 
 The EKSfraction Software Package is made available under the terms of the GNU 

@@ -1,445 +1,430 @@
-"Ecosystem Type","Beginning State","Ending State","Driver(s)","Year","10%","50%","90%"
-"Eucalypt Forest","Collapsed forest","Removed canopy, highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
+"Ecosystem Type","Beginning State","Ending State","Driver(s)","Year","10%","20%","30%","40%","50%","60%","70%","80%","90%"
+"Eucalypt Forest","Collapsed forest","Removed canopy with highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
 Ongoing weed control  
 Livestock exclusion  
 Feral animal control  
 +/- Revegetation  (e.g. direct seeding, planting tube stock)  
-","10","0.064","0.743","0.982"
-"Eucalypt Forest","Collapsed forest","Removed canopy, highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
+","10","0.064","0.426","0.585","0.674","0.743","0.804","0.859","0.919","0.982"
+"Eucalypt Forest","Collapsed forest","Removed canopy with highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
 Ongoing weed control  
 Livestock exclusion  
 Feral animal control  
 +/- Revegetation  (e.g. direct seeding, planting tube stock)  
-","25","0.359","0.859","0.978"
-"Eucalypt Forest","Collapsed forest","Removed canopy, highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
+","25","0.359","0.572","0.71","0.801","0.859","0.899","0.929","0.955","0.978"
+"Eucalypt Forest","Collapsed forest","Removed canopy with highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
 Ongoing weed control  
 Livestock exclusion  
 Feral animal control  
 +/- Revegetation  (e.g. direct seeding, planting tube stock)  
-","50","0.282","0.95","1"
-"Eucalypt Forest","Collapsed forest","Short single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
+","50","0.282","0.616","0.794","0.893","0.95","0.981","0.995","1","1"
+"Eucalypt Forest","Collapsed forest","Short, single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
 Planting/ direct seeding dense tree seedlings (focused on fast-growing species)   
 Follow up with supplementary planting or rely on seeds coming in afterwards  
 Feral animal control (e.g. fencing)  
-Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","10","0.529","0.759","0.932"
-"Eucalypt Forest","Collapsed forest","Short single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
+Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","10","0.529","0.609","0.664","0.715","0.759","0.8","0.842","0.886","0.932"
+"Eucalypt Forest","Collapsed forest","Short, single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
 Planting/ direct seeding dense tree seedlings (focused on fast-growing species)   
 Follow up with supplementary planting or rely on seeds coming in afterwards  
 Feral animal control (e.g. fencing)  
-Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","25","0.469","0.852","0.988"
-"Eucalypt Forest","Collapsed forest","Short single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
+Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","25","0.469","0.618","0.722","0.794","0.852","0.898","0.933","0.964","0.987"
+"Eucalypt Forest","Collapsed forest","Short, single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
 Planting/ direct seeding dense tree seedlings (focused on fast-growing species)   
 Follow up with supplementary planting or rely on seeds coming in afterwards  
 Feral animal control (e.g. fencing)  
-Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","50","0.154","0.947","1"
-"Eucalypt Forest","Cropping and exotic pastures","Short single-age forest","Site preparation  
+Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","50","0.154","0.373","0.625","0.826","0.947","0.991","1","1","1"
+"Eucalypt Forest","Cropping and sown pastures","Short, single-age forest","Site preparation  
 Remove livestock grazing  
 Weed removal (using fire, herbicide, mechanical treatments)  
 Feral animal control  
 Soil amelioration  
 Manage erosion  
 Revegetation (e.g. tube stock and seeding)  
-Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","10","0.222","0.687","0.937"
-"Eucalypt Forest","Cropping and exotic pastures","Short single-age forest","Site preparation  
+Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","10","0.221","0.453","0.556","0.629","0.687","0.744","0.799","0.86","0.937"
+"Eucalypt Forest","Cropping and sown pastures","Short, single-age forest","Site preparation  
 Remove livestock grazing  
 Weed removal (using fire, herbicide, mechanical treatments)  
 Feral animal control  
 Soil amelioration  
 Manage erosion  
 Revegetation (e.g. tube stock and seeding)  
-Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","25","0.279","0.819","0.985"
-"Eucalypt Forest","Cropping and exotic pastures","Short single-age forest","Site preparation  
+Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","25","0.279","0.514","0.658","0.752","0.82","0.875","0.918","0.955","0.985"
+"Eucalypt Forest","Cropping and sown pastures","Short, single-age forest","Site preparation  
 Remove livestock grazing  
 Weed removal (using fire, herbicide, mechanical treatments)  
 Feral animal control  
 Soil amelioration  
 Manage erosion  
 Revegetation (e.g. tube stock and seeding)  
-Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","50","0.077","0.968","1"
+Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","50","0.077","0.403","0.694","0.879","0.968","0.996","1","1","1"
 "Eucalypt Forest","Exotic plantations","Removed canopy with highly modified understorey","Harvest exotic plantations (and cease planting)  
 Weed control (using herbicide, manual removal, fire)  
 Manage feral animals  
-Manage grazing pressure/livestock","10","0.056","0.665","0.97"
+Manage grazing pressure/livestock","10","0.056","0.207","0.352","0.517","0.665","0.763","0.836","0.899","0.97"
 "Eucalypt Forest","Exotic plantations","Removed canopy with highly modified understorey","Harvest exotic plantations (and cease planting)  
 Weed control (using herbicide, manual removal, fire)  
 Manage feral animals  
-Manage grazing pressure/livestock","25","0.325","0.73","0.963"
+Manage grazing pressure/livestock","25","0.324","0.475","0.575","0.659","0.73","0.793","0.851","0.908","0.963"
 "Eucalypt Forest","Exotic plantations","Removed canopy with highly modified understorey","Harvest exotic plantations (and cease planting)  
 Weed control (using herbicide, manual removal, fire)  
 Manage feral animals  
-Manage grazing pressure/livestock","50","0.226","0.852","1"
-"Eucalypt Forest","Exotic plantations","Short single-age forest","Harvest exotic plantations  
+Manage grazing pressure/livestock","50","0.226","0.452","0.614","0.743","0.853","0.94","0.989","1","1"
+"Eucalypt Forest","Exotic plantations","Short, single-age forest","Harvest exotic plantations  
 Revegetation (e.g. direct seeding, planting tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","10","0.108","0.617","0.964"
-"Eucalypt Forest","Exotic plantations","Short single-age forest","Harvest exotic plantations  
+Introduce fire","10","0.108","0.227","0.373","0.513","0.618","0.708","0.79","0.871","0.964"
+"Eucalypt Forest","Exotic plantations","Short, single-age forest","Harvest exotic plantations  
 Revegetation (e.g. direct seeding, planting tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","25","0.276","0.818","0.984"
-"Eucalypt Forest","Exotic plantations","Short single-age forest","Harvest exotic plantations  
+Introduce fire","25","0.276","0.512","0.653","0.748","0.817","0.872","0.918","0.955","0.984"
+"Eucalypt Forest","Exotic plantations","Short, single-age forest","Harvest exotic plantations  
 Revegetation (e.g. direct seeding, planting tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","50","0.065","0.994","1"
-"Eucalypt Forest","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","10","0.086","0.787","0.995"
-"Eucalypt Forest","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","25","0.299","0.816","0.99"
-"Eucalypt Forest","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","50","0.15","0.896","1"
-"Eucalypt Forest","Native plantations","Tall single-age forest, highly modified understorey","Thin abandoned native tree plantations  
+Introduce fire","50","0.065","0.378","0.728","0.936","0.994","1","1","1","1"
+"Eucalypt Forest","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","10","0.086","0.42","0.6","0.706","0.786","0.849","0.906","0.957","0.995"
+"Eucalypt Forest","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","25","0.299","0.513","0.656","0.748","0.816","0.869","0.915","0.956","0.99"
+"Eucalypt Forest","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","50","0.15","0.498","0.754","0.846","0.896","0.935","0.971","0.999","1"
+"Eucalypt Forest","Native plantations","Tall single-age forest with highly modified understorey","Thin abandoned native tree plantations  
 In-fill planting e.g. direct seeding, planting tube stock  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","10","0.025","0.709","0.998"
-"Eucalypt Forest","Native plantations","Tall single-age forest, highly modified understorey","Thin abandoned native tree plantations  
+Introduce fire","10","0.025","0.155","0.467","0.618","0.71","0.784","0.856","0.929","0.998"
+"Eucalypt Forest","Native plantations","Tall single-age forest with highly modified understorey","Thin abandoned native tree plantations  
 In-fill planting e.g. direct seeding, planting tube stock  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","25","0.275","0.788","0.965"
-"Eucalypt Forest","Native plantations","Tall single-age forest, highly modified understorey","Thin abandoned native tree plantations  
+Introduce fire","25","0.275","0.469","0.63","0.724","0.788","0.84","0.883","0.924","0.965"
+"Eucalypt Forest","Native plantations","Tall single-age forest with highly modified understorey","Thin abandoned native tree plantations  
 In-fill planting e.g. direct seeding, planting tube stock  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","50","0.129","0.913","1"
+Introduce fire","50","0.127","0.471","0.689","0.826","0.913","0.967","0.993","1","1"
 "Eucalypt Forest","Removed","Removed canopy with highly modified understorey","Cease land clearing (or mining or the land-use that removed the vegetation)  
 Soil restoration  
-Revegetation (via direct seeding, planting of tube stock)","10","0.086","0.72","0.988"
+Revegetation (via direct seeding, planting of tube stock)","10","0.086","0.478","0.599","0.666","0.72","0.77","0.82","0.88","0.987"
 "Eucalypt Forest","Removed","Removed canopy with highly modified understorey","Cease land clearing (or mining or the land-use that removed the vegetation)  
 Soil restoration  
-Revegetation (via direct seeding, planting of tube stock)","25","0.362","0.711","0.961"
+Revegetation (via direct seeding, planting of tube stock)","25","0.362","0.478","0.567","0.642","0.711","0.778","0.843","0.904","0.961"
 "Eucalypt Forest","Removed","Removed canopy with highly modified understorey","Cease land clearing (or mining or the land-use that removed the vegetation)  
 Soil restoration  
-Revegetation (via direct seeding, planting of tube stock)","50","0.144","0.789","1"
-"Eucalypt Forest","Removed","Short single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
+Revegetation (via direct seeding, planting of tube stock)","50","0.145","0.371","0.526","0.661","0.789","0.903","0.974","0.998","1"
+"Eucalypt Forest","Removed","Short, single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
 Introduce fire  
 If mine site rehabilitation may need extensive soil amelioration  
-","10","0.219","0.67","0.93"
-"Eucalypt Forest","Removed","Short single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
+","10","0.219","0.444","0.542","0.61","0.67","0.726","0.783","0.846","0.93"
+"Eucalypt Forest","Removed","Short, single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
 Introduce fire  
 If mine site rehabilitation may need extensive soil amelioration  
-","25","0.273","0.798","0.982"
-"Eucalypt Forest","Removed","Short single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
+","25","0.272","0.493","0.633","0.726","0.798","0.856","0.904","0.947","0.981"
+"Eucalypt Forest","Removed","Short, single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
 Introduce fire  
 If mine site rehabilitation may need extensive soil amelioration  
-","50","0.075","0.929","1"
-"Eucalypt Forest","Removed canopy with highly modified understorey","Short single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","10","0.271","0.675","0.932"
-"Eucalypt Forest","Removed canopy with highly modified understorey","Short single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","25","0.357","0.817","0.996"
-"Eucalypt Forest","Removed canopy with highly modified understorey","Short single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","50","0.18","0.98","1"
-"Eucalypt Forest","Short single-age forest","Tall single-age forest with modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","10","0.107","0.604","0.993"
-"Eucalypt Forest","Short single-age forest","Tall single-age forest with modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","25","0.263","0.817","0.986"
-"Eucalypt Forest","Short single-age forest","Tall single-age forest with modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","50","0.307","0.856","1"
-"Eucalypt Forest","Tall single-age forest with highly modified understorey","Close to reference","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Supplementary planting - any species that didn't establish","10","0.109","0.463","0.915"
-"Eucalypt Forest","Tall single-age forest with highly modified understorey","Close to reference","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Supplementary planting - any species that didn't establish","25","0.181","0.547","0.903"
-"Eucalypt Forest","Tall single-age forest with highly modified understorey","Close to reference","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Supplementary planting - any species that didn't establish","50","0.378","0.683","0.912"
-"Eucalypt Forest","Tall single-age forest with highly modified understorey","Forest with modified understorey","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control method fails; Cultural fire management","10","0.11","0.451","0.913"
-"Eucalypt Forest","Tall single-age forest with highly modified understorey","Forest with modified understorey","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control method fails; Cultural fire management","25","0.186","0.543","0.901"
-"Eucalypt Forest","Tall single-age forest with highly modified understorey","Forest with modified understorey","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control method fails; Cultural fire management","50","0.387","0.69","0.92"
-"Eucalypt Forest","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","10","0.178","0.648","0.943"
-"Eucalypt Forest","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","25","0.263","0.746","0.925"
-"Eucalypt Forest","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","50","0.404","0.822","0.99"
-"Eucalypt Forest-Coastal","Collapsed forest","Removed canopy, highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
+","50","0.076","0.369","0.624","0.814","0.929","0.985","0.999","1","1"
+"Eucalypt Forest","Removed canopy with highly modified understorey","Short, single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","10","0.27","0.453","0.546","0.615","0.675","0.733","0.792","0.857","0.932"
+"Eucalypt Forest","Removed canopy with highly modified understorey","Short, single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","25","0.358","0.576","0.688","0.759","0.818","0.87","0.92","0.968","0.996"
+"Eucalypt Forest","Removed canopy with highly modified understorey","Short, single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","50","0.18","0.532","0.779","0.918","0.98","0.998","1","1","1"
+"Eucalypt Forest","Short, single-age forest","Tall single-age forest with highly modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","10","0.107","0.212","0.333","0.468","0.604","0.735","0.852","0.943","0.993"
+"Eucalypt Forest","Short, single-age forest","Tall single-age forest with highly modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","25","0.264","0.515","0.668","0.754","0.817","0.869","0.914","0.954","0.986"
+"Eucalypt Forest","Short, single-age forest","Tall single-age forest with highly modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","50","0.307","0.469","0.613","0.744","0.855","0.942","0.989","1","1"
+"Eucalypt Forest","Tall single-age forest with highly modified understorey","Close to reference","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Supplementary planting - any species that didn't establish","10","0.109","0.199","0.288","0.373","0.463","0.56","0.662","0.782","0.915"
+"Eucalypt Forest","Tall single-age forest with highly modified understorey","Close to reference","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Supplementary planting - any species that didn't establish","25","0.181","0.294","0.389","0.469","0.547","0.623","0.706","0.793","0.903"
+"Eucalypt Forest","Tall single-age forest with highly modified understorey","Close to reference","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Supplementary planting - any species that didn't establish","50","0.378","0.493","0.569","0.628","0.682","0.734","0.787","0.843","0.912"
+"Eucalypt Forest","Tall single-age forest with highly modified understorey","Forest with modified understorey","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control method fails; Cultural fire management","10","0.11","0.199","0.282","0.363","0.451","0.548","0.653","0.777","0.913"
+"Eucalypt Forest","Tall single-age forest with highly modified understorey","Forest with modified understorey","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control method fails; Cultural fire management","25","0.186","0.298","0.387","0.466","0.543","0.621","0.703","0.794","0.902"
+"Eucalypt Forest","Tall single-age forest with highly modified understorey","Forest with modified understorey","Exclude livestock; Vegetation establishment - growth and development of saplings into mature overstorey structure; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control method fails; Cultural fire management","50","0.388","0.498","0.573","0.634","0.69","0.743","0.796","0.854","0.92"
+"Eucalypt Forest","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","10","0.178","0.375","0.49","0.575","0.648","0.716","0.786","0.86","0.943"
+"Eucalypt Forest","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","25","0.263","0.531","0.638","0.699","0.746","0.787","0.828","0.87","0.925"
+"Eucalypt Forest","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","50","0.404","0.555","0.664","0.748","0.822","0.881","0.927","0.964","0.99"
+"Eucalypt Forest-Coastal","Collapsed forest","Removed canopy with highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
 Ongoing weed control  
 Livestock exclusion  
 Feral animal control  
 +/- Revegetation  (e.g. direct seeding, planting tube stock)  
-","10","0.052","0.361","0.974"
-"Eucalypt Forest-Coastal","Collapsed forest","Removed canopy, highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
+","10","0.052","0.106","0.172","0.253","0.361","0.495","0.651","0.836","0.974"
+"Eucalypt Forest-Coastal","Collapsed forest","Removed canopy with highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
 Ongoing weed control  
 Livestock exclusion  
 Feral animal control  
 +/- Revegetation  (e.g. direct seeding, planting tube stock)  
-","25","0.164","0.481","0.917"
-"Eucalypt Forest-Coastal","Collapsed forest","Removed canopy, highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
+","25","0.164","0.245","0.319","0.394","0.481","0.576","0.682","0.798","0.917"
+"Eucalypt Forest-Coastal","Collapsed forest","Removed canopy with highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
 Ongoing weed control  
 Livestock exclusion  
 Feral animal control  
 +/- Revegetation  (e.g. direct seeding, planting tube stock)  
-","50","0.086","0.634","1"
-"Eucalypt Forest-Coastal","Collapsed forest","Short single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
+","50","0.086","0.187","0.311","0.471","0.634","0.799","0.931","0.993","1"
+"Eucalypt Forest-Coastal","Collapsed forest","Short, single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
 Planting/ direct seeding dense tree seedlings (focused on fast-growing species)   
 Follow up with supplementary planting or rely on seeds coming in afterwards  
 Feral animal control (e.g. fencing)  
-Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","10","0.104","0.478","0.98"
-"Eucalypt Forest-Coastal","Collapsed forest","Short single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
+Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","10","0.104","0.179","0.265","0.367","0.477","0.6","0.735","0.875","0.98"
+"Eucalypt Forest-Coastal","Collapsed forest","Short, single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
 Planting/ direct seeding dense tree seedlings (focused on fast-growing species)   
 Follow up with supplementary planting or rely on seeds coming in afterwards  
 Feral animal control (e.g. fencing)  
-Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","25","0.227","0.678","0.994"
-"Eucalypt Forest-Coastal","Collapsed forest","Short single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
+Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","25","0.227","0.349","0.462","0.567","0.678","0.778","0.878","0.951","0.994"
+"Eucalypt Forest-Coastal","Collapsed forest","Short, single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
 Planting/ direct seeding dense tree seedlings (focused on fast-growing species)   
 Follow up with supplementary planting or rely on seeds coming in afterwards  
 Feral animal control (e.g. fencing)  
-Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","50","0.062","0.941","1"
-"Eucalypt Forest-Coastal","Cropping and exotic pastures","Short single-age forest","Site preparation  
+Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","50","0.063","0.221","0.467","0.734","0.941","0.998","1","1","1"
+"Eucalypt Forest-Coastal","Cropping and sown pastures","Short, single-age forest","Site preparation  
 Remove livestock grazing  
 Weed removal (using fire, herbicide, mechanical treatments)  
 Feral animal control  
 Soil amelioration  
 Manage erosion  
 Revegetation (e.g. tube stock and seeding)  
-Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","10","0.147","0.75","1"
-"Eucalypt Forest-Coastal","Cropping and exotic pastures","Short single-age forest","Site preparation  
+Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","10","0.147","0.278","0.431","0.596","0.75","0.882","0.967","0.997","1"
+"Eucalypt Forest-Coastal","Cropping and sown pastures","Short, single-age forest","Site preparation  
 Remove livestock grazing  
 Weed removal (using fire, herbicide, mechanical treatments)  
 Feral animal control  
 Soil amelioration  
 Manage erosion  
 Revegetation (e.g. tube stock and seeding)  
-Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","25","0.147","0.753","1"
-"Eucalypt Forest-Coastal","Cropping and exotic pastures","Short single-age forest","Site preparation  
+Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","25","0.147","0.289","0.443","0.606","0.753","0.888","0.97","0.997","1"
+"Eucalypt Forest-Coastal","Cropping and sown pastures","Short, single-age forest","Site preparation  
 Remove livestock grazing  
 Weed removal (using fire, herbicide, mechanical treatments)  
 Feral animal control  
 Soil amelioration  
 Manage erosion  
 Revegetation (e.g. tube stock and seeding)  
-Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","50","0.006","0.755","1"
+Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","50","0.006","0.037","0.151","0.392","0.756","0.987","1","1","1"
 "Eucalypt Forest-Coastal","Exotic plantations","Removed canopy with highly modified understorey","Harvest exotic plantations (and cease planting)  
 Weed control (using herbicide, manual removal, fire)  
 Manage feral animals  
-Manage grazing pressure/livestock","10","0.054","0.371","0.976"
+Manage grazing pressure/livestock","10","0.054","0.107","0.171","0.258","0.372","0.501","0.668","0.843","0.976"
 "Eucalypt Forest-Coastal","Exotic plantations","Removed canopy with highly modified understorey","Harvest exotic plantations (and cease planting)  
 Weed control (using herbicide, manual removal, fire)  
 Manage feral animals  
-Manage grazing pressure/livestock","25","0.166","0.494","0.922"
+Manage grazing pressure/livestock","25","0.166","0.249","0.33","0.406","0.494","0.583","0.688","0.8","0.922"
 "Eucalypt Forest-Coastal","Exotic plantations","Removed canopy with highly modified understorey","Harvest exotic plantations (and cease planting)  
 Weed control (using herbicide, manual removal, fire)  
 Manage feral animals  
-Manage grazing pressure/livestock","50","0.094","0.642","1"
-"Eucalypt Forest-Coastal","Exotic plantations","Short single-age forest","Harvest exotic plantations  
+Manage grazing pressure/livestock","50","0.094","0.2","0.331","0.485","0.641","0.801","0.93","0.992","1"
+"Eucalypt Forest-Coastal","Exotic plantations","Short, single-age forest","Harvest exotic plantations  
 Revegetation (e.g. direct seeding, planting tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","10","0.104","0.477","0.982"
-"Eucalypt Forest-Coastal","Exotic plantations","Short single-age forest","Harvest exotic plantations  
+Introduce fire","10","0.104","0.182","0.268","0.362","0.477","0.608","0.747","0.884","0.982"
+"Eucalypt Forest-Coastal","Exotic plantations","Short, single-age forest","Harvest exotic plantations  
 Revegetation (e.g. direct seeding, planting tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","25","0.223","0.679","0.994"
-"Eucalypt Forest-Coastal","Exotic plantations","Short single-age forest","Harvest exotic plantations  
+Introduce fire","25","0.223","0.349","0.46","0.57","0.679","0.783","0.876","0.953","0.994"
+"Eucalypt Forest-Coastal","Exotic plantations","Short, single-age forest","Harvest exotic plantations  
 Revegetation (e.g. direct seeding, planting tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","50","0.058","0.939","1"
-"Eucalypt Forest-Coastal","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","10","0.451","0.701","0.919"
-"Eucalypt Forest-Coastal","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","25","0.404","0.703","0.939"
-"Eucalypt Forest-Coastal","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","50","0.297","0.705","0.983"
-"Eucalypt Forest-Coastal","Native plantations","Tall single-age forest, highly modified understorey","Thin abandoned native tree plantations  
+Introduce fire","50","0.058","0.194","0.436","0.729","0.938","0.997","1","1","1"
+"Eucalypt Forest-Coastal","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","10","0.451","0.535","0.599","0.65","0.701","0.751","0.803","0.856","0.919"
+"Eucalypt Forest-Coastal","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","25","0.404","0.503","0.576","0.643","0.703","0.763","0.821","0.88","0.939"
+"Eucalypt Forest-Coastal","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","50","0.297","0.418","0.523","0.618","0.705","0.786","0.862","0.934","0.983"
+"Eucalypt Forest-Coastal","Native plantations","Tall single-age forest with highly modified understorey","Thin abandoned native tree plantations  
 In-fill planting e.g. direct seeding, planting tube stock  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","10","0.018","0.152","0.771"
-"Eucalypt Forest-Coastal","Native plantations","Tall single-age forest, highly modified understorey","Thin abandoned native tree plantations  
+Introduce fire","10","0.018","0.039","0.065","0.1","0.151","0.226","0.335","0.5","0.772"
+"Eucalypt Forest-Coastal","Native plantations","Tall single-age forest with highly modified understorey","Thin abandoned native tree plantations  
 In-fill planting e.g. direct seeding, planting tube stock  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","25","0.031","0.174","0.69"
-"Eucalypt Forest-Coastal","Native plantations","Tall single-age forest, highly modified understorey","Thin abandoned native tree plantations  
+Introduce fire","25","0.031","0.057","0.087","0.125","0.173","0.239","0.332","0.466","0.69"
+"Eucalypt Forest-Coastal","Native plantations","Tall single-age forest with highly modified understorey","Thin abandoned native tree plantations  
 In-fill planting e.g. direct seeding, planting tube stock  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","50","0.062","0.216","0.61"
+Introduce fire","50","0.062","0.096","0.132","0.17","0.216","0.271","0.343","0.441","0.61"
 "Eucalypt Forest-Coastal","Removed","Removed canopy with highly modified understorey","Cease land clearing (or mining or the land-use that removed the vegetation)  
 Soil restoration  
-Revegetation (via direct seeding, planting of tube stock)","10","0.056","0.364","0.971"
+Revegetation (via direct seeding, planting of tube stock)","10","0.055","0.108","0.176","0.258","0.364","0.497","0.658","0.834","0.971"
 "Eucalypt Forest-Coastal","Removed","Removed canopy with highly modified understorey","Cease land clearing (or mining or the land-use that removed the vegetation)  
 Soil restoration  
-Revegetation (via direct seeding, planting of tube stock)","25","0.165","0.482","0.92"
+Revegetation (via direct seeding, planting of tube stock)","25","0.164","0.244","0.323","0.402","0.482","0.575","0.676","0.791","0.92"
 "Eucalypt Forest-Coastal","Removed","Removed canopy with highly modified understorey","Cease land clearing (or mining or the land-use that removed the vegetation)  
 Soil restoration  
-Revegetation (via direct seeding, planting of tube stock)","50","0.092","0.626","1"
-"Eucalypt Forest-Coastal","Removed","Short single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
+Revegetation (via direct seeding, planting of tube stock)","50","0.092","0.197","0.318","0.465","0.627","0.793","0.923","0.989","1"
+"Eucalypt Forest-Coastal","Removed","Short, single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
 Introduce fire  
 If mine site rehabilitation may need extensive soil amelioration  
-","10","0.149","0.76","1"
-"Eucalypt Forest-Coastal","Removed","Short single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
+","10","0.149","0.289","0.451","0.6","0.76","0.891","0.972","0.998","1"
+"Eucalypt Forest-Coastal","Removed","Short, single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
 Introduce fire  
 If mine site rehabilitation may need extensive soil amelioration  
-","25","0.147","0.771","1"
-"Eucalypt Forest-Coastal","Removed","Short single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
+","25","0.147","0.295","0.447","0.617","0.77","0.899","0.974","0.998","1"
+"Eucalypt Forest-Coastal","Removed","Short, single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
 Introduce fire  
 If mine site rehabilitation may need extensive soil amelioration  
-","50","0.007","0.783","1"
-"Eucalypt Forest-Coastal","Removed canopy with highly modified understorey","Short single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","10","0.108","0.439","0.95"
-"Eucalypt Forest-Coastal","Removed canopy with highly modified understorey","Short single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","25","0.312","0.777","0.997"
-"Eucalypt Forest-Coastal","Removed canopy with highly modified understorey","Short single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","50","0.12","0.999","1"
-"Eucalypt Forest-Coastal","Short single-age forest","Tall single-age forest with modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","10","0.182","0.505","0.917"
-"Eucalypt Forest-Coastal","Short single-age forest","Tall single-age forest with modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","25","0.259","0.573","0.908"
-"Eucalypt Forest-Coastal","Short single-age forest","Tall single-age forest with modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","50","0.415","0.69","0.916"
-"Eucalypt Forest-Coastal","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","10","0.07","0.328","0.876"
-"Eucalypt Forest-Coastal","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","25","0.133","0.433","0.895"
-"Eucalypt Forest-Coastal","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","50","0.08","0.569","1"
-"Eucalypt Forest-Inland","Collapsed forest","Removed canopy, highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
+","50","0.007","0.042","0.145","0.409","0.782","0.988","1","1","1"
+"Eucalypt Forest-Coastal","Removed canopy with highly modified understorey","Short, single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","10","0.108","0.183","0.257","0.342","0.44","0.552","0.678","0.82","0.95"
+"Eucalypt Forest-Coastal","Removed canopy with highly modified understorey","Short, single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","25","0.312","0.452","0.571","0.681","0.777","0.858","0.927","0.976","0.997"
+"Eucalypt Forest-Coastal","Removed canopy with highly modified understorey","Short, single-age forest","Revegetation - overstorey species (high density); Supplementary planting - any species that didn't establish; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - appropriate monitoring, surveylance and control; Exclude livestock; Protection from browsing fauna (native or introduced)","50","0.12","0.391","0.724","0.958","0.999","1","1","1","1"
+"Eucalypt Forest-Coastal","Short, single-age forest","Tall single-age forest with highly modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","10","0.182","0.264","0.342","0.423","0.505","0.592","0.692","0.797","0.917"
+"Eucalypt Forest-Coastal","Short, single-age forest","Tall single-age forest with highly modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","25","0.259","0.349","0.424","0.499","0.573","0.648","0.727","0.815","0.908"
+"Eucalypt Forest-Coastal","Short, single-age forest","Tall single-age forest with highly modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","50","0.415","0.501","0.572","0.632","0.69","0.742","0.795","0.853","0.916"
+"Eucalypt Forest-Coastal","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","10","0.07","0.122","0.18","0.25","0.328","0.419","0.538","0.69","0.875"
+"Eucalypt Forest-Coastal","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","25","0.133","0.207","0.278","0.352","0.433","0.527","0.633","0.759","0.895"
+"Eucalypt Forest-Coastal","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","50","0.08","0.165","0.273","0.406","0.57","0.749","0.892","0.981","1"
+"Eucalypt Forest-Inland","Collapsed forest","Removed canopy with highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
 Ongoing weed control  
 Livestock exclusion  
 Feral animal control  
 +/- Revegetation  (e.g. direct seeding, planting tube stock)  
-","10","0.055","0.36","0.979"
-"Eucalypt Forest-Inland","Collapsed forest","Removed canopy, highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
+","10","0.055","0.109","0.175","0.257","0.36","0.492","0.665","0.841","0.979"
+"Eucalypt Forest-Inland","Collapsed forest","Removed canopy with highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
 Ongoing weed control  
 Livestock exclusion  
 Feral animal control  
 +/- Revegetation  (e.g. direct seeding, planting tube stock)  
-","25","0.166","0.487","0.92"
-"Eucalypt Forest-Inland","Collapsed forest","Removed canopy, highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
+","25","0.166","0.245","0.321","0.401","0.487","0.587","0.69","0.808","0.92"
+"Eucalypt Forest-Inland","Collapsed forest","Removed canopy with highly modified understorey","Intensive weed removal (using herbicide, manual removal, fire)  
 Ongoing weed control  
 Livestock exclusion  
 Feral animal control  
 +/- Revegetation  (e.g. direct seeding, planting tube stock)  
-","50","0.088","0.635","1"
-"Eucalypt Forest-Inland","Collapsed forest","Short single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
+","50","0.087","0.193","0.322","0.462","0.636","0.802","0.933","0.992","1"
+"Eucalypt Forest-Inland","Collapsed forest","Short, single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
 Planting/ direct seeding dense tree seedlings (focused on fast-growing species)   
 Follow up with supplementary planting or rely on seeds coming in afterwards  
 Feral animal control (e.g. fencing)  
-Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","10","0.11","0.345","0.79"
-"Eucalypt Forest-Inland","Collapsed forest","Short single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
+Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","10","0.11","0.165","0.219","0.278","0.345","0.421","0.514","0.631","0.79"
+"Eucalypt Forest-Inland","Collapsed forest","Short, single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
 Planting/ direct seeding dense tree seedlings (focused on fast-growing species)   
 Follow up with supplementary planting or rely on seeds coming in afterwards  
 Feral animal control (e.g. fencing)  
-Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","25","0.249","0.493","0.804"
-"Eucalypt Forest-Inland","Collapsed forest","Short single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
+Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","25","0.249","0.32","0.381","0.438","0.493","0.555","0.623","0.708","0.804"
+"Eucalypt Forest-Inland","Collapsed forest","Short, single-age forest","Start with weed control (herbicide and/or fire, manual removal)  
 Planting/ direct seeding dense tree seedlings (focused on fast-growing species)   
 Follow up with supplementary planting or rely on seeds coming in afterwards  
 Feral animal control (e.g. fencing)  
-Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","50","0.098","0.787","1"
-"Eucalypt Forest-Inland","Cropping and exotic pastures","Short single-age forest","Site preparation  
+Ongoing weed management See ** for other site prep and habitat augmentation (logs etc) that may be needed","50","0.098","0.23","0.403","0.6","0.787","0.929","0.99","1","1"
+"Eucalypt Forest-Inland","Cropping and sown pastures","Short, single-age forest","Site preparation  
 Remove livestock grazing  
 Weed removal (using fire, herbicide, mechanical treatments)  
 Feral animal control  
 Soil amelioration  
 Manage erosion  
 Revegetation (e.g. tube stock and seeding)  
-Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","10","0.075","0.41","0.973"
-"Eucalypt Forest-Inland","Cropping and exotic pastures","Short single-age forest","Site preparation  
+Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","10","0.075","0.138","0.214","0.299","0.41","0.538","0.686","0.843","0.973"
+"Eucalypt Forest-Inland","Cropping and sown pastures","Short, single-age forest","Site preparation  
 Remove livestock grazing  
 Weed removal (using fire, herbicide, mechanical treatments)  
 Feral animal control  
 Soil amelioration  
 Manage erosion  
 Revegetation (e.g. tube stock and seeding)  
-Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","25","0.249","0.496","0.8"
-"Eucalypt Forest-Inland","Cropping and exotic pastures","Short single-age forest","Site preparation  
+Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","25","0.249","0.321","0.38","0.438","0.496","0.558","0.624","0.7","0.801"
+"Eucalypt Forest-Inland","Cropping and sown pastures","Short, single-age forest","Site preparation  
 Remove livestock grazing  
 Weed removal (using fire, herbicide, mechanical treatments)  
 Feral animal control  
 Soil amelioration  
 Manage erosion  
 Revegetation (e.g. tube stock and seeding)  
-Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","50","0.045","0.658","1"
+Habitat augmentation for a few fauna e.g. reptiles (but not all fauna, eg. mammals)","50","0.045","0.127","0.252","0.437","0.659","0.856","0.978","1","1"
 "Eucalypt Forest-Inland","Exotic plantations","Removed canopy with highly modified understorey","Harvest exotic plantations (and cease planting)  
 Weed control (using herbicide, manual removal, fire)  
 Manage feral animals  
-Manage grazing pressure/livestock","10","0.052","0.363","0.974"
+Manage grazing pressure/livestock","10","0.052","0.107","0.174","0.26","0.363","0.493","0.656","0.835","0.974"
 "Eucalypt Forest-Inland","Exotic plantations","Removed canopy with highly modified understorey","Harvest exotic plantations (and cease planting)  
 Weed control (using herbicide, manual removal, fire)  
 Manage feral animals  
-Manage grazing pressure/livestock","25","0.164","0.483","0.914"
+Manage grazing pressure/livestock","25","0.164","0.242","0.316","0.396","0.483","0.576","0.676","0.788","0.913"
 "Eucalypt Forest-Inland","Exotic plantations","Removed canopy with highly modified understorey","Harvest exotic plantations (and cease planting)  
 Weed control (using herbicide, manual removal, fire)  
 Manage feral animals  
-Manage grazing pressure/livestock","50","0.087","0.629","1"
-"Eucalypt Forest-Inland","Exotic plantations","Short single-age forest","Harvest exotic plantations  
+Manage grazing pressure/livestock","50","0.087","0.18","0.304","0.459","0.63","0.795","0.924","0.991","1"
+"Eucalypt Forest-Inland","Exotic plantations","Short, single-age forest","Harvest exotic plantations  
 Revegetation (e.g. direct seeding, planting tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","10","0.111","0.344","0.786"
-"Eucalypt Forest-Inland","Exotic plantations","Short single-age forest","Harvest exotic plantations  
+Introduce fire","10","0.111","0.166","0.223","0.281","0.344","0.419","0.514","0.625","0.784"
+"Eucalypt Forest-Inland","Exotic plantations","Short, single-age forest","Harvest exotic plantations  
 Revegetation (e.g. direct seeding, planting tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","25","0.25","0.498","0.804"
-"Eucalypt Forest-Inland","Exotic plantations","Short single-age forest","Harvest exotic plantations  
+Introduce fire","25","0.25","0.325","0.385","0.442","0.498","0.559","0.622","0.701","0.803"
+"Eucalypt Forest-Inland","Exotic plantations","Short, single-age forest","Harvest exotic plantations  
 Revegetation (e.g. direct seeding, planting tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","50","0.105","0.785","1"
-"Eucalypt Forest-Inland","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","10","0.133","0.432","0.903"
-"Eucalypt Forest-Inland","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","25","0.129","0.433","0.903"
-"Eucalypt Forest-Inland","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","50","0.055","0.428","0.997"
-"Eucalypt Forest-Inland","Native plantations","Tall single-age forest, highly modified understorey","Thin abandoned native tree plantations  
+Introduce fire","50","0.105","0.235","0.398","0.593","0.785","0.927","0.989","1","1"
+"Eucalypt Forest-Inland","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","10","0.133","0.202","0.273","0.352","0.431","0.53","0.638","0.762","0.903"
+"Eucalypt Forest-Inland","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","25","0.129","0.203","0.275","0.351","0.433","0.528","0.636","0.76","0.903"
+"Eucalypt Forest-Inland","Forest with modified understorey","Close to reference","Exclude livestock; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Weed control - various methods (manual, chemical, other); Cultural fire management","50","0.055","0.116","0.2","0.297","0.428","0.589","0.768","0.925","0.997"
+"Eucalypt Forest-Inland","Native plantations","Tall single-age forest with highly modified understorey","Thin abandoned native tree plantations  
 In-fill planting e.g. direct seeding, planting tube stock  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","10","0.013","0.119","0.726"
-"Eucalypt Forest-Inland","Native plantations","Tall single-age forest, highly modified understorey","Thin abandoned native tree plantations  
+Introduce fire","10","0.013","0.027","0.047","0.077","0.119","0.178","0.275","0.439","0.725"
+"Eucalypt Forest-Inland","Native plantations","Tall single-age forest with highly modified understorey","Thin abandoned native tree plantations  
 In-fill planting e.g. direct seeding, planting tube stock  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","25","0.023","0.138","0.634"
-"Eucalypt Forest-Inland","Native plantations","Tall single-age forest, highly modified understorey","Thin abandoned native tree plantations  
+Introduce fire","25","0.023","0.042","0.066","0.097","0.138","0.194","0.272","0.401","0.634"
+"Eucalypt Forest-Inland","Native plantations","Tall single-age forest with highly modified understorey","Thin abandoned native tree plantations  
 In-fill planting e.g. direct seeding, planting tube stock  
 Control weeds (using herbicide, manual removal, fire) and pests   
-Introduce fire","50","0.054","0.176","0.507"
+Introduce fire","50","0.054","0.082","0.11","0.141","0.176","0.221","0.279","0.365","0.507"
 "Eucalypt Forest-Inland","Removed","Removed canopy with highly modified understorey","Cease land clearing (or mining or the land-use that removed the vegetation)  
 Soil restoration  
-Revegetation (via direct seeding, planting of tube stock)","10","0.055","0.361","0.974"
+Revegetation (via direct seeding, planting of tube stock)","10","0.055","0.109","0.177","0.26","0.362","0.492","0.651","0.824","0.974"
 "Eucalypt Forest-Inland","Removed","Removed canopy with highly modified understorey","Cease land clearing (or mining or the land-use that removed the vegetation)  
 Soil restoration  
-Revegetation (via direct seeding, planting of tube stock)","25","0.162","0.49","0.917"
+Revegetation (via direct seeding, planting of tube stock)","25","0.162","0.246","0.324","0.403","0.49","0.582","0.687","0.802","0.917"
 "Eucalypt Forest-Inland","Removed","Removed canopy with highly modified understorey","Cease land clearing (or mining or the land-use that removed the vegetation)  
 Soil restoration  
-Revegetation (via direct seeding, planting of tube stock)","50","0.093","0.645","1"
-"Eucalypt Forest-Inland","Removed","Short single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
+Revegetation (via direct seeding, planting of tube stock)","50","0.092","0.197","0.322","0.471","0.644","0.804","0.927","0.991","1"
+"Eucalypt Forest-Inland","Removed","Short, single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
 Introduce fire  
 If mine site rehabilitation may need extensive soil amelioration  
-","10","0.077","0.403","0.965"
-"Eucalypt Forest-Inland","Removed","Short single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
+","10","0.077","0.14","0.213","0.301","0.402","0.527","0.671","0.827","0.965"
+"Eucalypt Forest-Inland","Removed","Short, single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
 Introduce fire  
 If mine site rehabilitation may need extensive soil amelioration  
-","25","0.248","0.497","0.802"
-"Eucalypt Forest-Inland","Removed","Short single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
+","25","0.248","0.321","0.383","0.435","0.497","0.554","0.625","0.702","0.801"
+"Eucalypt Forest-Inland","Removed","Short, single-age forest","Revegetation (vis direct seeding, planting of tube stock)  
 Control weeds (using herbicide, manual removal, fire) and pests   
 Introduce fire  
 If mine site rehabilitation may need extensive soil amelioration  
-","50","0.046","0.666","1"
-"Eucalypt Forest-Inland","Short single-age forest","Tall single-age forest with modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","10","0.001","0.099","1"
-"Eucalypt Forest-Inland","Short single-age forest","Tall single-age forest with modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","25","0.022","0.211","0.908"
-"Eucalypt Forest-Inland","Short single-age forest","Tall single-age forest with modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","50","0.059","0.467","0.998"
-"Eucalypt Forest-Inland","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","10","0.072","0.333","0.883"
-"Eucalypt Forest-Inland","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","25","0.133","0.437","0.91"
-"Eucalypt Forest-Inland","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","50","0.08","0.573","1"
-"Rainforests & Vine Thicket","Collapsed overstorey with highly modified understorey","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","10","0.003","0.722","0.999"
-"Rainforests & Vine Thicket","Collapsed overstorey with highly modified understorey","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","25","0.05","0.719","0.902"
-"Rainforests & Vine Thicket","Collapsed overstorey with highly modified understorey","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","50","0.081","0.676","1"
-"Rainforests & Vine Thicket","Cropping and sown pastures","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","10","0","0.625","0.988"
-"Rainforests & Vine Thicket","Cropping and sown pastures","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","25","0.002","0.662","0.967"
-"Rainforests & Vine Thicket","Cropping and sown pastures","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","50","0.018","0.585","0.999"
+","50","0.047","0.133","0.262","0.441","0.668","0.868","0.979","1","1"
+"Eucalypt Forest-Inland","Short, single-age forest","Tall single-age forest with highly modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","10","0.001","0.005","0.016","0.042","0.099","0.222","0.485","0.873","1"
+"Eucalypt Forest-Inland","Short, single-age forest","Tall single-age forest with highly modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","25","0.022","0.051","0.088","0.137","0.211","0.312","0.459","0.657","0.908"
+"Eucalypt Forest-Inland","Short, single-age forest","Tall single-age forest with highly modified understorey","Exclude livestock; Cessation of selective logging; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Habitat -  Addition of ground layer habitat and fauna refugia (logs, rocks); Weed control - various methods (manual, chemical, other); Cultural fire management; Supplementary planting - late successional species","50","0.059","0.128","0.213","0.325","0.467","0.626","0.809","0.945","0.998"
+"Eucalypt Forest-Inland","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","10","0.072","0.126","0.182","0.249","0.333","0.432","0.549","0.705","0.884"
+"Eucalypt Forest-Inland","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","25","0.133","0.203","0.278","0.355","0.437","0.529","0.645","0.769","0.911"
+"Eucalypt Forest-Inland","Tall single-age forest with transformed understorey","Tall single-age forest with highly modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock; Cultural fire management; Weed control - appropriate monitoring, surveilance and control","50","0.08","0.167","0.276","0.406","0.572","0.74","0.892","0.981","1"
+"Rainforests & Vine Thicket","Collapsed/Removed overstorey, highly modified understorey","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","10","0.003","0.215","0.406","0.589","0.722","0.803","0.868","0.931","0.999"
+"Rainforests & Vine Thicket","Collapsed/Removed overstorey, highly modified understorey","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","25","0.05","0.401","0.591","0.67","0.719","0.759","0.798","0.841","0.902"
+"Rainforests & Vine Thicket","Collapsed/Removed overstorey, highly modified understorey","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","50","0.081","0.367","0.48","0.576","0.676","0.789","0.915","0.996","1"
+"Rainforests & Vine Thicket","Cropping or sown pasture","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","10","0","0.063","0.328","0.494","0.625","0.74","0.841","0.927","0.988"
+"Rainforests & Vine Thicket","Cropping or sown pasture","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","25","0.002","0.031","0.376","0.545","0.661","0.754","0.834","0.907","0.967"
+"Rainforests & Vine Thicket","Cropping or sown pasture","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","50","0.018","0.064","0.216","0.422","0.585","0.721","0.847","0.954","0.999"
 "Rainforests & Vine Thicket","Cultivated woody with modified, mostly native understorey","Regenerating rainforest with highly modified understorey","Selective removal of cultivated species  
-Revegetation if needed","10","0.008","0.609","0.978"
+Revegetation if needed","10","0.008","0.229","0.377","0.481","0.609","0.771","0.861","0.921","0.978"
 "Rainforests & Vine Thicket","Cultivated woody with modified, mostly native understorey","Regenerating rainforest with highly modified understorey","Selective removal of cultivated species  
-Revegetation if needed","25","0.032","0.742","0.969"
+Revegetation if needed","25","0.032","0.251","0.473","0.619","0.742","0.834","0.893","0.935","0.969"
 "Rainforests & Vine Thicket","Cultivated woody with modified, mostly native understorey","Regenerating rainforest with highly modified understorey","Selective removal of cultivated species  
-Revegetation if needed","50","0.063","0.83","1"
-"Rainforests & Vine Thicket","Highly modified overstorey and modified understorey","Regenerating rainforest with highly modified understorey","Weed control - woody weed removal; Revegetation - all strata (with reference species)","10","0.013","0.497","0.831"
-"Rainforests & Vine Thicket","Highly modified overstorey and modified understorey","Regenerating rainforest with highly modified understorey","Weed control - woody weed removal; Revegetation - all strata (with reference species)","25","0.209","0.571","0.954"
-"Rainforests & Vine Thicket","Highly modified overstorey and modified understorey","Regenerating rainforest with highly modified understorey","Weed control - woody weed removal; Revegetation - all strata (with reference species)","50","0.084","0.924","1"
-"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Highly modified overstorey and modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Reduce or maintain appropriate total grazing pressure (livestock); Manage edge effects","10","0.255","0.709","0.994"
-"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Highly modified overstorey and modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Reduce or maintain appropriate total grazing pressure (livestock); Manage edge effects","25","0.581","0.81","0.952"
-"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Highly modified overstorey and modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Reduce or maintain appropriate total grazing pressure (livestock); Manage edge effects","50","0.405","0.838","1"
-"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Regenerating rainforest with highly modified understorey","Weed control - various methods (manual, chemical, other); Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","10","0.004","0.566","0.88"
-"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Regenerating rainforest with highly modified understorey","Weed control - various methods (manual, chemical, other); Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","25","0.346","0.719","0.957"
-"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Regenerating rainforest with highly modified understorey","Weed control - various methods (manual, chemical, other); Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","50","0.359","0.946","1"
-"Rainforests & Vine Thicket","Rainforest with highly modified understorey","Rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.141","0.762","1"
-"Rainforests & Vine Thicket","Rainforest with highly modified understorey","Rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.499","0.84","0.984"
-"Rainforests & Vine Thicket","Rainforest with highly modified understorey","Rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.216","0.925","1"
-"Rainforests & Vine Thicket","Rainforest with highly modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.065","0.697","0.998"
-"Rainforests & Vine Thicket","Rainforest with highly modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.365","0.763","0.946"
-"Rainforests & Vine Thicket","Rainforest with highly modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.342","0.864","1"
-"Rainforests & Vine Thicket","Rainforest with modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.213","0.702","0.998"
-"Rainforests & Vine Thicket","Rainforest with modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.312","0.766","0.997"
-"Rainforests & Vine Thicket","Rainforest with modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.548","0.864","0.994"
-"Rainforests & Vine Thicket","Reference overstorey  with modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.569","0.831","0.976"
-"Rainforests & Vine Thicket","Reference overstorey  with modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.569","0.834","0.978"
-"Rainforests & Vine Thicket","Reference overstorey  with modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.416","0.852","0.999"
-"Rainforests & Vine Thicket","Reference overstorey with highly modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.023","0.56","0.935"
-"Rainforests & Vine Thicket","Reference overstorey with highly modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.592","0.916","0.994"
-"Rainforests & Vine Thicket","Reference overstorey with highly modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.881","0.999","1"
-"Rainforests & Vine Thicket","Reference overstorey with highly modified understorey","Reference overstorey with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.415","0.783","0.941"
-"Rainforests & Vine Thicket","Reference overstorey with highly modified understorey","Reference overstorey with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.768","0.92","0.985"
-"Rainforests & Vine Thicket","Reference overstorey with highly modified understorey","Reference overstorey with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.867","0.987","1"
-"Rainforests & Vine Thicket","Reference overstorey with modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.249","0.769","0.958"
-"Rainforests & Vine Thicket","Reference overstorey with modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.683","0.931","0.999"
-"Rainforests & Vine Thicket","Reference overstorey with modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.827","0.992","1"
-"Rainforests & Vine Thicket","Regenerating rainforest with highly modified understorey","Regenerating rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Manage edge effects; Vegetation removal - mowing or slashing herbaceous layer to limit competitive exclusion","10","0.162","0.707","0.971"
-"Rainforests & Vine Thicket","Regenerating rainforest with highly modified understorey","Regenerating rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Manage edge effects; Vegetation removal - mowing or slashing herbaceous layer to limit competitive exclusion","25","0.497","0.811","0.983"
-"Rainforests & Vine Thicket","Regenerating rainforest with highly modified understorey","Regenerating rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Manage edge effects; Vegetation removal - mowing or slashing herbaceous layer to limit competitive exclusion","50","0.29","0.96","1"
-"Rainforests & Vine Thicket","Regenerating rainforest with modified understorey","Rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.134","0.587","0.972"
-"Rainforests & Vine Thicket","Regenerating rainforest with modified understorey","Rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.476","0.74","0.935"
-"Rainforests & Vine Thicket","Regenerating rainforest with modified understorey","Rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.605","0.857","1"
-"Rainforests & Vine Thicket","Regenerating rainforest with modified understorey","Reference overstorey with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.008","0.462","0.93"
-"Rainforests & Vine Thicket","Regenerating rainforest with modified understorey","Reference overstorey with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.368","0.835","0.967"
-"Rainforests & Vine Thicket","Regenerating rainforest with modified understorey","Reference overstorey with modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.842","0.998","1"
-"Rainforests & Vine Thicket","Removed","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","10","0.001","0.642","1"
-"Rainforests & Vine Thicket","Removed","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","25","0.002","0.666","0.988"
-"Rainforests & Vine Thicket","Removed","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","50","0.014","0.612","1"
+Revegetation if needed","50","0.062","0.292","0.529","0.702","0.83","0.911","0.961","0.99","1"
+"Rainforests & Vine Thicket","Highly modified overstorey and modified understorey","Regenerating rainforest with highly modified understorey","Weed control - woody weed removal; Revegetation - all strata (with reference species)","10","0.013","0.131","0.33","0.423","0.497","0.563","0.631","0.711","0.831"
+"Rainforests & Vine Thicket","Highly modified overstorey and modified understorey","Regenerating rainforest with highly modified understorey","Weed control - woody weed removal; Revegetation - all strata (with reference species)","25","0.209","0.294","0.381","0.472","0.571","0.678","0.786","0.88","0.954"
+"Rainforests & Vine Thicket","Highly modified overstorey and modified understorey","Regenerating rainforest with highly modified understorey","Weed control - woody weed removal; Revegetation - all strata (with reference species)","50","0.084","0.171","0.391","0.715","0.924","0.994","1","1","1"
+"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Highly modified overstorey and modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Reduce or maintain appropriate total grazing pressure (livestock); Manage edge effects","10","0.255","0.449","0.573","0.648","0.709","0.769","0.848","0.938","0.994"
+"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Highly modified overstorey and modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Reduce or maintain appropriate total grazing pressure (livestock); Manage edge effects","25","0.581","0.673","0.729","0.774","0.811","0.845","0.878","0.911","0.952"
+"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Highly modified overstorey and modified understorey","Weed control - various methods (manual, chemical, other); Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Reduce or maintain appropriate total grazing pressure (livestock); Manage edge effects","50","0.405","0.56","0.666","0.755","0.838","0.91","0.964","0.993","1"
+"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Regenerating rainforest with highly modified understorey","Weed control - various methods (manual, chemical, other); Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","10","0.004","0.04","0.227","0.465","0.566","0.636","0.696","0.762","0.88"
+"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Regenerating rainforest with highly modified understorey","Weed control - various methods (manual, chemical, other); Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","25","0.346","0.481","0.58","0.656","0.719","0.774","0.831","0.89","0.957"
+"Rainforests & Vine Thicket","Highly modified overstorey and understorey","Regenerating rainforest with highly modified understorey","Weed control - various methods (manual, chemical, other); Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","50","0.36","0.548","0.678","0.81","0.946","0.999","1","1","1"
+"Rainforests & Vine Thicket","Reference overstorey, highly modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.032","0.083","0.208","0.462","0.659","0.771","0.85","0.916","0.976"
+"Rainforests & Vine Thicket","Reference overstorey, highly modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.458","0.633","0.733","0.802","0.852","0.893","0.927","0.956","0.984"
+"Rainforests & Vine Thicket","Reference overstorey, highly modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.53","0.753","0.873","0.939","0.975","0.993","0.999","1","1"
+"Rainforests & Vine Thicket","Reference overstorey, highly modified understorey","Reference overstorey, modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.308","0.488","0.609","0.701","0.771","0.827","0.876","0.922","0.975"
+"Rainforests & Vine Thicket","Reference overstorey, highly modified understorey","Reference overstorey, modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.618","0.743","0.81","0.855","0.89","0.918","0.942","0.964","0.984"
+"Rainforests & Vine Thicket","Reference overstorey, highly modified understorey","Reference overstorey, modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.531","0.797","0.895","0.945","0.973","0.989","0.997","1","1"
+"Rainforests & Vine Thicket","Reference overstorey, modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.281","0.46","0.606","0.705","0.778","0.837","0.888","0.935","0.977"
+"Rainforests & Vine Thicket","Reference overstorey, modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.509","0.676","0.779","0.844","0.891","0.926","0.953","0.977","0.997"
+"Rainforests & Vine Thicket","Reference overstorey, modified understorey","Reference","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.586","0.748","0.847","0.912","0.955","0.981","0.994","1","1"
+"Rainforests & Vine Thicket","Regenerating rainforest with highly modified understorey","Regenerating rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Manage edge effects; Vegetation removal - mowing or slashing herbaceous layer to limit competitive exclusion","10","0.162","0.289","0.447","0.599","0.707","0.785","0.85","0.908","0.971"
+"Rainforests & Vine Thicket","Regenerating rainforest with highly modified understorey","Regenerating rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Manage edge effects; Vegetation removal - mowing or slashing herbaceous layer to limit competitive exclusion","25","0.497","0.608","0.688","0.755","0.811","0.858","0.904","0.946","0.983"
+"Rainforests & Vine Thicket","Regenerating rainforest with highly modified understorey","Regenerating rainforest with modified understorey","Weed control - various methods (manual, chemical, other); Manage edge effects; Vegetation removal - mowing or slashing herbaceous layer to limit competitive exclusion","50","0.29","0.66","0.823","0.911","0.96","0.987","0.997","1","1"
+"Rainforests & Vine Thicket","Regenerating rainforest with modified understorey","Reference overstorey, modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","10","0.02","0.079","0.232","0.411","0.553","0.668","0.77","0.863","0.949"
+"Rainforests & Vine Thicket","Regenerating rainforest with modified understorey","Reference overstorey, modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","25","0.421","0.535","0.624","0.703","0.775","0.835","0.885","0.925","0.959"
+"Rainforests & Vine Thicket","Regenerating rainforest with modified understorey","Reference overstorey, modified understorey","Weed control - various methods (manual, chemical, other); Weed control - reduction in weed propagules in landscape; Manage and maintain appropriate total grazing pressure (includes native and introduced herbivores, and 'ferals'); Exclude livestock","50","0.663","0.772","0.853","0.922","0.97","0.992","0.999","1","1"
+"Rainforests & Vine Thicket","Removed","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","10","0.001","0.205","0.379","0.518","0.642","0.762","0.872","0.96","1"
+"Rainforests & Vine Thicket","Removed","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","25","0.002","0.221","0.431","0.558","0.666","0.762","0.848","0.928","0.988"
+"Rainforests & Vine Thicket","Removed","Regenerating rainforest with highly modified understorey","Revegetation - all strata (with reference species); Nutrification of soil (stock camps, fertiliser addition)","50","0.014","0.049","0.163","0.414","0.612","0.737","0.841","0.944","1"

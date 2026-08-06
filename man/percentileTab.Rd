@@ -25,6 +25,8 @@ columns `TransitionTime` (years of assessment), `FracLo` (lower tertile) and
 a single transition from a beginning ecosystem state to an end ecosystem
 state for a single driver (management action). Missing values not allowed.}
 
+\item{percentiles}{numeric vector of percentiles}
+
 \item{nsim}{numeric number of Monte Carlo realisations}
 
 \item{link}{character Link function, currently `cloglog`}

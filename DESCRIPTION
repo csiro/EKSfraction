@@ -1,9 +1,9 @@
 Package: EKSfraction
 Type: Package
-Date: 2025-10-13
+Date: 2026-08-06
 Title: Predicted fractions of ecoystems in beginning or ending states for the 
   Ecological Knowledge System
-Version: 0.3.0
+Version: 0.4.0
 Authors@R: person(c("Geoffrey", "R."), "Hosack", email = "geoff.hosack@csiro.au", 
   role = c("aut", "cre"), comment = c(ORCID = "0000-0002-6462-6817"))
 Copyright: Commonwealth Scientific and Industrial Research Organisation (CSIRO) 
@@ -12,7 +12,7 @@ Description: Prediction of fraction of ecosystem in beginning or ending state
   given choice of drivers based on probabilistic expert elicitation to support 
   the Ecological Knowledge System. This package produces plots and tables from 
   the predictive prior of Bayesian GLMs. The elicitation procedure uses a 
-  simplified example of protocols described in Hosack (2024) "Prior elicitation 
+  simplified example of protocols described in Hosack (2026) "Prior elicitation 
   for generalised linear models and extensions" 
   <https://doi.org/10.1214/24-BA1472>.
 Depends: R (>= 3.5.0)

@@ -16,11 +16,11 @@ LICENSE file for information on data licenses.
 
 To cite this package use:
 
-  Hosack GR (2025). _EKSfraction: Predicted fractions of ecoystems in beginning 
+  Hosack GR (2026). _EKSfraction: Predicted fractions of ecoystems in beginning 
   or ending states for the Ecological Knowledge System_. R package version 
-  0.3.0.
+  0.4.0.
 
-  Hosack GR (2024). “Prior elicitation for generalised linear models and 
-  extensions.” _Bayesian Analysis_. Advance Publication 1-30,
+  Hosack GR (2026). “Prior elicitation for generalised linear models and 
+  extensions.” _Bayesian Analysis_ 21(1): 341-370,
   <https://doi.org/10.1214/24-BA1472>.
   

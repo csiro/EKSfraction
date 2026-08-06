@@ -1,13 +1,13 @@
 ---
-title: "Analysis of NCMMA"
+title: "Analysis of NCCMA"
 author: "Geoffrey R. Hosack"
 output: 
   rmarkdown::html_document
 vignette: >
-  %\VignetteIndexEntry{Analysis of NCMMA 2024}
+  %\VignetteIndexEntry{Analysis of NCCMA 2024}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
-bibliography: NCMMArefs.bib
+bibliography: NCCMArefs.bib
 link-citations: TRUE
 ---
 
@@ -20,23 +20,30 @@ knitr::opts_chunk$set(
 
 # Outline and Background
 
-This vignette analyses probabilistic elicitation data from the NCMMA Workshop facilitated by the CSIRO Ecological Knowledge System Project Team in November 2024. Experts predicted the fraction of sites that would transition from a beginning ecosystem state to a target end ecosystem state for a subset of years after deployment of a management action. The elicitation procedure used to develop predictive Bayesian generalised linear models (GLMs) is described by @Hosack2024. The experts nominated a lower minimum time for reporting the predicted transition fraction. Experts were also asked to provide predicted transition fractions at 25 years post deployment and in some cases also 100 years post deployment.
+This vignette analyses probabilistic elicitation data from the NCCMA Workshop facilitated by the CSIRO Ecological Knowledge System Project Team in November 2024. Experts predicted the fraction of sites that would transition from a beginning ecosystem state to a target end ecosystem state for a subset of years after deployment of a management action. The elicitation procedure used to develop predictive Bayesian generalised linear models (GLMs) is described by @Hosack2024. The experts nominated a lower minimum time for reporting the predicted transition fraction. Experts were also asked to provide predicted transition fractions at 25 years post deployment and in some cases also 100 years post deployment.
 
 The elicitation data are presented in Section [Elicitation Data for Predicted Transition Fractions]. The statistical model and analysis is described in Section [Model] followed by [Estimation and Prediction]. Individual predictions are graphically presented in Section [Individual Predictions] and aggregated predictions in Section [Bayesian Model Average Predictions]. The Section [Table of Predictions] provides unevaluated code to generate a summary table of predictions. The package vignette concludes with supporting [References].
 
 # Elicitation Data for Predicted Transition Fractions
 
-To access the aliased NCMMA workshop data, first load the `EKSfraction` R package.
+To access the aliased NCCMA workshop data, first load the `EKSfraction` R package.
 
 ```{r setup}
 library(EKSfraction)
 ```
 
-The NCMMA dataset can then be loaded into the session. *See `?NCMMA2024` for information about this dataset*.
+Version 0.4.0 of the *EKSfraction* R package uses naming conventions for states and drivers finalised in August 2026. The following output displays the citation information and package version currently loaded in R.
 
 ```{r}
-data(NCMMA2024)
-dat <- NCMMA2024
+citation("EKSfraction")
+packageVersion("EKSfraction")
+```
+
+See `?NCCMA2024` for information about the dataset.
+
+```{r}
+data(NCCMA2024)
+dat <- NCCMA2024
 
 # create model ID based on concatenation of ecoystem, beginning state, ending
 # state, driver(s)
@@ -57,7 +64,7 @@ dat <- dat[!(recID%in%rid.ones), ]
 dat$Driver <- gsub("\n", "  \n", dat$Driver)
 ```
 
-Let $M_i$ with $i \in \{1, 2, \ldots,  L\}$ denote the alternative models that address the assessed permutations of ecosystem state, beginning state, ending state and driver(s). Let $A_i = \{1, 2, \ldots, n_i\}$ denote the set of $n_i$ experts that contributed assessments for model $M_i$. The NCMMA dataset includes elicitation data from `r length(unique(dat$AliasID))` experts. Each record represents a prediction where an expert entered two points to bound their predicted one-third central probability interval for the fraction of sites that would transition from the beginning to the ending state in a given year post deployment of the driver(s). These data include expert assessments that elicited two or three 1/3 central credible intervals for the fraction of sites that transitioned by different years given model $M_i$.
+Let $M_i$ with $i \in \{1, 2, \ldots,  L\}$ denote the alternative models that address the assessed permutations of ecosystem state, beginning state, ending state and driver(s). Let $A_i = \{1, 2, \ldots, n_i\}$ denote the set of $n_i$ experts that contributed assessments for model $M_i$. The NCCMA dataset includes elicitation data from `r length(unique(dat$AliasID))` experts. Each record represents a prediction where an expert entered two points to bound their predicted one-third central probability interval for the fraction of sites that would transition from the beginning to the ending state in a given year post deployment of the driver(s). These data include expert assessments that elicited two or three 1/3 central credible intervals for the fraction of sites that transitioned by different years given model $M_i$.
 
 
 # Model
@@ -299,7 +306,7 @@ for (i in unique(dat$model)) {
 }
 
 # save table to user specified directory
-write.csv(tab, file = "tableNCMMA2024.csv", row.names = FALSE)
+write.csv(tab, file = "tableNCCMA2024.csv", row.names = FALSE)
 
 ```
 
