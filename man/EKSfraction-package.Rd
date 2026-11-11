@@ -4,16 +4,18 @@
 \name{EKSfraction-package}
 \alias{EKSfraction}
 \alias{EKSfraction-package}
-\title{Predicted fractions of ecoystems in beginning or ending states for the
+\title{Predicted fraction of ecosystem types in end state for pilot regions of the
 Ecological Knowledge System}
 \description{
-Prediction of fraction of ecosystem in beginning or ending state
-given choice of drivers based on probabilistic expert elicitation to support
-the Ecological Knowledge System. This package produces plots and tables from
-the predictive prior of Bayesian GLMs. The elicitation procedure uses a
-simplified example of protocols described in Hosack (2024) "Prior elicitation
-  for generalised linear models and extensions"
-<https://doi.org/10.1214/24-BA1472>.
+Prediction of fraction of ecosystem types in beginning or ending state
+given choice of drivers. Predictions are based on probabilistic expert
+elicitation to support Regional Pilot State and Transition Models in the
+Ecological Knowledge System. This package produces plots and tables from
+the predictive prior of Bayesian GLMs applied to the North Central Catchment
+Management Authority (NCCMA) and Burnett Mary (BMRG) pilot regions. The
+elicitation procedure uses a  simplified example of protocols described in
+Hosack (2026) "Prior elicitation for generalised linear models and
+extensions" <https://doi.org/10.1214/24-BA1472>.
 }
 \author{
 \strong{Maintainer}: Geoffrey R. Hosack \email{geoff.hosack@csiro.au} (\href{https://orcid.org/0000-0002-6462-6817}{ORCID})

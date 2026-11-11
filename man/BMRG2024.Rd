@@ -3,7 +3,7 @@
 \docType{data}
 \name{BMRG2024}
 \alias{BMRG2024}
-\title{Expert elicitation data for BuMRG workshop November 2024}
+\title{Expert elicitation data for BMRG workshop November 2024}
 \format{
 ## `BMRG2024`
 A data frame with 292 rows and 8 variables
@@ -19,15 +19,21 @@ A data frame with 292 rows and 8 variables
  \item{FracHi}{higher tertile estimate of transition fraction}
 }
 }
+\source{
+Richards, Anna; Good, Megan; Murphy, Helen; Bugnot, Ana; Butler, Don;
+Fitch, Peter; Fraser, Jodie; Hosack, Geoff; Moran, Catherine; Munroe,
+Samantha; Prober, Suzanne; Rochelmeyer, Ellen; Saunders, Megan; Tetreault
+Campbell, Sally; Williams, Kristen (2025): Ecological Knowledge System:
+Regional Pilot State and Transition Models. v5. CSIRO. Data Collection.
+<https://doi.org/10.25919/dzz4-y286>. Release date 30 October 2026.
+}
 \usage{
 data(BMRG2024)
 }
 \description{
 A dataset containing the elicited data predicting the fraction of sites that
-transition following management actions by year post deployment. This
-dataset uses state and driver naming convention finalised in August 2026.
-}
-\author{
-CSIRO Ecological Knowledge System Project Team
+transition following management actions by year post deployment. The EKS
+dataset released on 30 October 2026 is revised from an earlier 2025 edition
+with updated and corrected ecosystem state and driver names.
 }
 \keyword{datasets}

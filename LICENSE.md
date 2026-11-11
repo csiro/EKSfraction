@@ -12,3 +12,18 @@ field of the DESCRIPTION file. You can obtain a copy of the GPLv3 license at
 
 All data included in the EKSfraction package are licensed under CC BY 4.0 
 <https://creativecommons.org/licenses/by/4.0/>.
+
+## Attribution
+
+### data/BMRG2024.RData and data/NCCMA2024.RData
+Elicited ecosystem transition predictions are supplied by CSIRO and licensed 
+under CC BY 4.0. 
+
+Source:
+
+Richards, Anna; Good, Megan; Murphy, Helen; Bugnot, Ana; Butler, Don; Fitch, 
+Peter; Fraser, Jodie; Hosack, Geoff; Moran, Catherine; Munroe, Samantha; Prober, 
+Suzanne; Rochelmeyer, Ellen; Saunders, Megan; Tetreault Campbell, Sally; 
+Williams, Kristen (2025): Ecological Knowledge System: Regional Pilot State and 
+Transition Models. v5. CSIRO. Data Collection. 
+<ttps://doi.org/10.25919/dzz4-y286>

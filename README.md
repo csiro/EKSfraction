@@ -1,4 +1,4 @@
-Copyright (c) 2025 Commonwealth Scientific and Industrial Research Organisation
+Copyright (c) 2026 Commonwealth Scientific and Industrial Research Organisation
 (CSIRO) ABN 41 687 119 230.
 
 This code is released under a General Public License, version 3 or any higher
